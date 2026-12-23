@@ -1,0 +1,3 @@
+cnn
+AUG 14 2008  BREAKING NEWS
+Sample content for CNN 081408 0630PM PT Breaking News.txt

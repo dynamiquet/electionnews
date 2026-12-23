@@ -1,0 +1,1333 @@
+Year,Station,Relative Path,Station In First Lines
+2008,abc,abc 08\August 08\080208\ABC 080208 0100AM PT Evening News.txt,no
+2008,abc,abc 08\August 08\080208\ABC 080208 0500PM CT Evening News.txt,yes
+2008,abc,abc 08\August 08\080208\ABC 080208 0600AM PT Breaking News.txt,no
+2008,abc,abc 08\August 08\080308\ABC 080308 0300PM PT World Report.txt,no
+2008,abc,abc 08\August 08\080308\ABC 080308 0430AM CT Breaking News.txt,no
+2008,abc,abc 08\August 08\080308\ABC 080308 1230PM MT Breaking News.txt,no
+2008,abc,abc 08\August 08\081008\ABC 081008 0630AM MT Morning News.txt,no
+2008,abc,abc 08\August 08\081008\ABC 081008 1000AM MT World Report.txt,yes
+2008,abc,abc 08\August 08\081008\ABC 081008 1000PM CT World Report.txt,yes
+2008,abc,abc 08\August 08\081008\ABC 081008 1000PM ET Breaking News.txt,yes
+2008,abc,abc 08\August 08\081008\ABC 081008 1100PM CT Morning News.txt,yes
+2008,abc,abc 08\August 08\082308\ABC 082308 0530AM MT Newsroom.txt,no
+2008,abc,abc 08\August 08\082308\ABC 082308 0630AM PT World Report.txt,yes
+2008,abc,abc 08\August 08\082308\ABC 082308 1130PM MT World Report.txt,yes
+2008,abc,abc 08\August 08\082808\ABC 082808 0130PM CT Breaking News.txt,yes
+2008,abc,abc 08\August 08\082808\ABC 082808 0400PM MT World Report.txt,yes
+2008,abc,abc 08\August 08\082808\ABC 082808 0500PM PT World Report.txt,yes
+2008,abc,abc 08\August 08\082808\ABC 082808 0530AM PT Morning News.txt,no
+2008,abc,abc 08\August 08\082808\ABC 082808 1000PM MT Morning News.txt,no
+2008,abc,abc 08\November 08\110208\ABC 110208 0400AM MT World Report.txt,yes
+2008,abc,abc 08\November 08\110208\ABC 110208 0400PM CT Morning News.txt,yes
+2008,abc,abc 08\November 08\110208\ABC 110208 0400PM ET Evening News.txt,yes
+2008,abc,abc 08\November 08\110208\ABC 110208 0600AM PT Newsroom.txt,yes
+2008,abc,abc 08\November 08\110708\ABC 110708 0930PM ET Evening News.txt,no
+2008,abc,abc 08\November 08\110708\ABC 110708 1030AM PT Evening News.txt,no
+2008,abc,abc 08\November 08\110708\ABC 110708 1230AM CT World Report.txt,yes
+2008,abc,abc 08\November 08\110908\ABC 110908 0230PM PT Newsroom.txt,no
+2008,abc,abc 08\November 08\110908\ABC 110908 0300AM ET Evening News.txt,yes
+2008,abc,abc 08\November 08\110908\ABC 110908 0330PM PT World Report.txt,no
+2008,abc,abc 08\November 08\110908\ABC 110908 0700PM MT Evening News.txt,yes
+2008,abc,abc 08\November 08\110908\ABC 110908 0800PM CT Newsroom.txt,yes
+2008,abc,abc 08\November 08\111008\ABC 111008 0200AM PT Newsroom.txt,no
+2008,abc,abc 08\November 08\111008\ABC 111008 0200PM MT World Report.txt,yes
+2008,abc,abc 08\November 08\111008\ABC 111008 0730AM PT Newsroom.txt,yes
+2008,abc,abc 08\November 08\111008\ABC 111008 1000PM PT Evening News.txt,no
+2008,abc,abc 08\November 08\111008\ABC 111008 1130PM MT World Report.txt,yes
+2008,abc,abc 08\November 08\111208\ABC 111208 0100AM ET Breaking News.txt,yes
+2008,abc,abc 08\November 08\111208\ABC 111208 0100PM MT Breaking News.txt,yes
+2008,abc,abc 08\November 08\111208\ABC 111208 0330AM MT Breaking News.txt,no
+2008,abc,abc 08\November 08\111208\ABC 111208 0430PM MT Newsroom.txt,yes
+2008,abc,abc 08\November 08\112108\ABC 112108 0130AM ET Breaking News.txt,no
+2008,abc,abc 08\November 08\112108\ABC 112108 0330AM CT Evening News.txt,no
+2008,abc,abc 08\November 08\112108\ABC 112108 0500AM MT Evening News.txt,no
+2008,abc,abc 08\November 08\112108\ABC 112108 0500PM PT Evening News.txt,yes
+2008,abc,abc 08\November 08\112108\ABC 112108 1100PM PT Morning News.txt,yes
+2008,abc,abc 08\November 08\112508\ABC 112508 0430AM ET Breaking News.txt,no
+2009,abc,abc 09\August 09\080309\ABC 080309 0600PM MT World Report.txt,yes
+2009,abc,abc 09\August 09\080309\ABC 080309 1230AM ET Morning News.txt,yes
+2009,abc,abc 09\August 09\080409\ABC 080409 0430PM CT World Report.txt,yes
+2009,abc,abc 09\August 09\080409\ABC 080409 0930PM PT Breaking News.txt,yes
+2009,abc,abc 09\August 09\080409\ABC 080409 1230AM PT World Report.txt,yes
+2009,abc,abc 09\August 09\080909\ABC 080909 0630AM CT Evening News.txt,yes
+2009,abc,abc 09\August 09\080909\ABC 080909 1230AM MT Newsroom.txt,yes
+2009,abc,abc 09\August 09\081409\ABC 081409 0500PM ET Morning News.txt,yes
+2009,abc,abc 09\August 09\081409\ABC 081409 0530PM PT Morning News.txt,no
+2009,abc,abc 09\August 09\081409\ABC 081409 0800PM ET Morning News.txt,yes
+2009,abc,abc 09\August 09\081509\ABC 081509 0530PM MT World Report.txt,yes
+2009,abc,abc 09\August 09\081809\ABC 081809 0330PM PT Morning News.txt,no
+2009,abc,abc 09\October 09\100109\ABC 100109 0130AM CT Newsroom.txt,no
+2009,abc,abc 09\October 09\100109\ABC 100109 0200AM CT World Report.txt,yes
+2009,abc,abc 09\October 09\100109\ABC 100109 0330PM CT Newsroom.txt,yes
+2009,abc,abc 09\October 09\100109\ABC 100109 0830PM CT World Report.txt,yes
+2009,abc,abc 09\October 09\100109\ABC 100109 1130PM ET Breaking News.txt,yes
+2009,abc,abc 09\October 09\100309\ABC 100309 0130AM ET Morning News.txt,no
+2009,abc,abc 09\October 09\100309\ABC 100309 0200AM MT World Report.txt,yes
+2009,abc,abc 09\October 09\100309\ABC 100309 0530PM CT Morning News.txt,yes
+2009,abc,abc 09\October 09\100409\ABC 100409 0100AM CT Breaking News.txt,yes
+2009,abc,abc 09\October 09\100409\ABC 100409 0100PM PT Morning News.txt,yes
+2009,abc,abc 09\October 09\100409\ABC 100409 0530PM PT Newsroom.txt,yes
+2009,abc,abc 09\October 09\100409\ABC 100409 1030AM CT Breaking News.txt,yes
+2009,abc,abc 09\October 09\100709\ABC 100709 0900PM CT Newsroom.txt,yes
+2009,abc,abc 09\October 09\101609\ABC 101609 0130AM CT World Report.txt,yes
+2009,abc,abc 09\October 09\101609\ABC 101609 0800AM CT World Report.txt,no
+2009,abc,abc 09\October 09\101609\ABC 101609 0800AM PT Evening News.txt,yes
+2009,abc,abc 09\October 09\101609\ABC 101609 0930AM MT World Report.txt,yes
+2009,abc,abc 09\October 09\101609\ABC 101609 1000AM CT Breaking News.txt,yes
+2009,abc,abc 09\October 09\101909\ABC 101909 0230PM ET Newsroom.txt,yes
+2009,abc,abc 09\October 09\101909\ABC 101909 0230PM MT Newsroom.txt,yes
+2009,abc,abc 09\October 09\101909\ABC 101909 1130AM MT Breaking News.txt,no
+2009,abc,abc 09\October 09\102409\ABC 102409 0130AM ET Newsroom.txt,yes
+2009,abc,abc 09\October 09\102409\ABC 102409 0200PM MT Morning News.txt,yes
+2009,abc,abc 09\October 09\102409\ABC 102409 0230AM MT Newsroom.txt,no
+2009,abc,abc 09\October 09\102409\ABC 102409 0330AM MT Newsroom.txt,yes
+2009,abc,abc 09\October 09\102409\ABC 102409 1230PM ET Breaking News.txt,yes
+2009,abc,abc 09\October 09\102709\ABC 102709 0100AM ET Newsroom.txt,no
+2009,abc,abc 09\October 09\102709\ABC 102709 0330PM MT Evening News.txt,yes
+2009,abc,abc 09\October 09\102709\ABC 102709 0400PM ET Evening News.txt,yes
+2009,abc,abc 09\October 09\102709\ABC 102709 0530PM PT Breaking News.txt,no
+2009,abc,abc 09\October 09\102709\ABC 102709 0630AM PT Breaking News.txt,yes
+2008,cbs,cbs 08\July 08\070108\CBS 070108 0100PM ET Newsroom.txt,yes
+2008,cbs,cbs 08\July 08\070108\CBS 070108 0500AM CT Evening News.txt,yes
+2008,cbs,cbs 08\July 08\070908\CBS 070908 0130PM CT Evening News.txt,yes
+2008,cbs,cbs 08\July 08\070908\CBS 070908 0800PM PT World Report.txt,yes
+2008,cbs,cbs 08\July 08\070908\CBS 070908 0930AM PT Breaking News.txt,yes
+2008,cbs,cbs 08\July 08\070908\CBS 070908 1130AM ET World Report.txt,no
+2008,cbs,cbs 08\July 08\071408\CBS 071408 0530PM CT World Report.txt,no
+2008,cbs,cbs 08\July 08\071508\CBS 071508 0130AM CT World Report.txt,yes
+2008,cbs,cbs 08\July 08\071508\CBS 071508 0600AM PT Newsroom.txt,yes
+2008,cbs,cbs 08\July 08\071508\CBS 071508 0700AM ET Evening News.txt,yes
+2008,cbs,cbs 08\July 08\071808\CBS 071808 0730AM MT Newsroom.txt,no
+2008,cbs,cbs 08\July 08\071808\CBS 071808 1130AM CT Morning News.txt,no
+2008,cbs,cbs 08\July 08\071808\CBS 071808 1200AM PT Newsroom.txt,no
+2008,cbs,cbs 08\July 08\072008\CBS 072008 0630PM CT World Report.txt,yes
+2008,cbs,cbs 08\July 08\072008\CBS 072008 0800PM ET Evening News.txt,yes
+2008,cbs,cbs 08\July 08\072008\CBS 072008 0800PM ET World Report.txt,yes
+2008,cbs,cbs 08\July 08\072008\CBS 072008 0800PM MT Evening News.txt,yes
+2008,cbs,cbs 08\November 08\110408\CBS 110408 0400PM PT Morning News.txt,no
+2008,cbs,cbs 08\November 08\110408\CBS 110408 0530PM PT Evening News.txt,no
+2008,cbs,cbs 08\November 08\110408\CBS 110408 0630PM ET Evening News.txt,yes
+2008,cbs,cbs 08\November 08\110408\CBS 110408 0630PM PT Morning News.txt,yes
+2008,cbs,cbs 08\November 08\110408\CBS 110408 0730AM CT Breaking News.txt,yes
+2008,cbs,cbs 08\November 08\111108\CBS 111108 1130AM PT Breaking News.txt,no
+2008,cbs,cbs 08\November 08\111208\CBS 111208 0500PM PT Evening News.txt,yes
+2008,cbs,cbs 08\November 08\111208\CBS 111208 0530PM PT Evening News.txt,no
+2008,cbs,cbs 08\November 08\111208\CBS 111208 0730AM MT Newsroom.txt,yes
+2008,cbs,cbs 08\November 08\111208\CBS 111208 0900PM PT Evening News.txt,yes
+2008,cbs,cbs 08\November 08\111308\CBS 111308 0330AM ET Newsroom.txt,no
+2008,cbs,cbs 08\November 08\111308\CBS 111308 1030AM CT World Report.txt,no
+2008,cbs,cbs 08\November 08\111308\CBS 111308 1030AM MT World Report.txt,yes
+2008,cbs,cbs 08\November 08\111808\CBS 111808 0300PM CT World Report.txt,yes
+2008,cbs,cbs 08\November 08\111808\CBS 111808 0330AM PT Newsroom.txt,no
+2008,cbs,cbs 08\November 08\111808\CBS 111808 0800AM ET Newsroom.txt,yes
+2008,cbs,cbs 08\November 08\111808\CBS 111808 1130AM CT Breaking News.txt,yes
+2008,cbs,cbs 08\November 08\112408\CBS 112408 0130PM MT Morning News.txt,yes
+2008,cbs,cbs 08\November 08\112408\CBS 112408 0600PM ET Morning News.txt,yes
+2008,cbs,cbs 08\November 08\112408\CBS 112408 1200AM ET Morning News.txt,yes
+2008,cbs,cbs 08\November 08\112708\CBS 112708 1100PM MT Evening News.txt,yes
+2008,cbs,cbs 08\October 08\100608\CBS 100608 1030PM MT Newsroom.txt,yes
+2008,cbs,cbs 08\October 08\100708\CBS 100708 0530PM CT Morning News.txt,yes
+2008,cbs,cbs 08\October 08\100708\CBS 100708 0600AM CT Breaking News.txt,yes
+2008,cbs,cbs 08\October 08\100708\CBS 100708 1130AM MT Morning News.txt,yes
+2008,cbs,cbs 08\October 08\101608\CBS 101608 0330PM CT Breaking News.txt,yes
+2008,cbs,cbs 08\October 08\101608\CBS 101608 0500PM ET Evening News.txt,yes
+2008,cbs,cbs 08\October 08\101608\CBS 101608 0600PM PT Morning News.txt,yes
+2008,cbs,cbs 08\October 08\102308\CBS 102308 1000PM ET Evening News.txt,no
+2008,cbs,cbs 08\September 08\090308\CBS 090308 0100PM MT Evening News.txt,yes
+2008,cbs,cbs 08\September 08\090708\CBS 090708 0100AM CT Morning News.txt,yes
+2008,cbs,cbs 08\September 08\090708\CBS 090708 0230AM MT Morning News.txt,yes
+2008,cbs,cbs 08\September 08\091108\CBS 091108 1030AM PT World Report.txt,yes
+2008,cbs,cbs 08\September 08\091208\CBS 091208 0600AM MT Newsroom.txt,no
+2008,cbs,cbs 08\September 08\091208\CBS 091208 0830PM MT Breaking News.txt,yes
+2008,cbs,cbs 08\September 08\092108\CBS 092108 0800AM CT World Report.txt,yes
+2008,cbs,cbs 08\September 08\092608\CBS 092608 0330AM PT Morning News.txt,no
+2008,cbs,cbs 08\September 08\092608\CBS 092608 0500PM CT Newsroom.txt,yes
+2008,cbs,cbs 08\September 08\092608\CBS 092608 0700AM MT World Report.txt,no
+2008,cbs,cbs 08\September 08\092608\CBS 092608 0730AM PT Newsroom.txt,yes
+2008,cbs,cbs 08\September 08\092608\CBS 092608 1130AM CT Evening News.txt,yes
+2008,cbs,cbs 08\September 08\092708\CBS 092708 0300PM MT Evening News.txt,yes
+2008,cbs,cbs 08\September 08\092708\CBS 092708 0400PM ET Evening News.txt,no
+2008,cbs,cbs 08\September 08\092708\CBS 092708 0530AM MT World Report.txt,yes
+2008,cbs,cbs 08\September 08\092708\CBS 092708 0730AM CT World Report.txt,no
+2008,cbs,cbs 08\September 08\092708\CBS 092708 0730PM MT Evening News.txt,yes
+2009,cbs,cbs 09\July 09\070209\CBS 070209 0730AM ET Breaking News.txt,yes
+2009,cbs,cbs 09\July 09\070509\CBS 070509 0130PM MT Newsroom.txt,yes
+2009,cbs,cbs 09\July 09\070509\CBS 070509 0400PM CT World Report.txt,no
+2009,cbs,cbs 09\July 09\070509\CBS 070509 0430AM ET Breaking News.txt,yes
+2009,cbs,cbs 09\July 09\070509\CBS 070509 0930PM CT Newsroom.txt,yes
+2009,cbs,cbs 09\July 09\070709\CBS 070709 0330PM ET Newsroom.txt,no
+2009,cbs,cbs 09\July 09\070709\CBS 070709 0400PM PT Newsroom.txt,yes
+2009,cbs,cbs 09\July 09\070709\CBS 070709 0900PM PT Newsroom.txt,yes
+2009,cbs,cbs 09\July 09\070709\CBS 070709 1230AM ET Breaking News.txt,no
+2009,cbs,cbs 09\July 09\070909\CBS 070909 0130PM MT World Report.txt,no
+2009,cbs,cbs 09\July 09\071309\CBS 071309 0400AM MT Breaking News.txt,yes
+2009,cbs,cbs 09\July 09\071309\CBS 071309 0630AM PT World Report.txt,yes
+2009,cbs,cbs 09\July 09\071509\CBS 071509 0100PM MT Breaking News.txt,yes
+2009,cbs,cbs 09\July 09\071509\CBS 071509 0400AM ET Morning News.txt,yes
+2009,cbs,cbs 09\July 09\071509\CBS 071509 0600PM MT Evening News.txt,yes
+2009,cbs,cbs 09\July 09\071909\CBS 071909 0300AM ET Breaking News.txt,yes
+2009,cbs,cbs 09\July 09\071909\CBS 071909 0800PM ET Newsroom.txt,yes
+2009,cbs,cbs 09\July 09\071909\CBS 071909 0900AM PT World Report.txt,yes
+2009,cbs,cbs 09\July 09\072209\CBS 072209 0130PM MT World Report.txt,no
+2009,cbs,cbs 09\July 09\072209\CBS 072209 0700PM MT World Report.txt,no
+2009,cbs,cbs 09\July 09\072709\CBS 072709 0130PM ET World Report.txt,no
+2009,cbs,cbs 09\July 09\072709\CBS 072709 0400AM PT Newsroom.txt,no
+2009,cbs,cbs 09\July 09\072709\CBS 072709 0530PM CT Evening News.txt,yes
+2009,cbs,cbs 09\July 09\072709\CBS 072709 0630PM MT Newsroom.txt,no
+2009,cbs,cbs 09\July 09\072809\CBS 072809 0230PM CT Newsroom.txt,yes
+2009,cbs,cbs 09\July 09\072809\CBS 072809 0300PM CT World Report.txt,no
+2009,cbs,cbs 09\July 09\072809\CBS 072809 1130AM MT World Report.txt,no
+2009,cbs,cbs 09\September 09\090309\CBS 090309 0600AM ET Breaking News.txt,yes
+2009,cbs,cbs 09\September 09\090709\CBS 090709 0500AM PT Newsroom.txt,yes
+2009,cbs,cbs 09\September 09\090709\CBS 090709 0700PM ET Breaking News.txt,yes
+2009,cbs,cbs 09\September 09\090709\CBS 090709 1030AM MT Evening News.txt,yes
+2009,cbs,cbs 09\September 09\091509\CBS 091509 0500AM CT World Report.txt,yes
+2009,cbs,cbs 09\September 09\091509\CBS 091509 0730PM CT Breaking News.txt,yes
+2009,cbs,cbs 09\September 09\091509\CBS 091509 0900PM CT Newsroom.txt,yes
+2009,cbs,cbs 09\September 09\091509\CBS 091509 0900PM PT Newsroom.txt,yes
+2009,cbs,cbs 09\September 09\091509\CBS 091509 1200PM ET Newsroom.txt,yes
+2009,cbs,cbs 09\September 09\091609\CBS 091609 0600AM MT Newsroom.txt,yes
+2009,cbs,cbs 09\September 09\091809\CBS 091809 0100AM ET Newsroom.txt,yes
+2009,cbs,cbs 09\September 09\091809\CBS 091809 0330PM ET Morning News.txt,no
+2009,cbs,cbs 09\September 09\091809\CBS 091809 0400PM ET Morning News.txt,no
+2009,cbs,cbs 09\September 09\091809\CBS 091809 1130PM PT Evening News.txt,yes
+2009,cbs,cbs 09\September 09\091809\CBS 091809 1230AM PT Breaking News.txt,yes
+2010,cbs,cbs 10\October 10\100210\CBS 100210 0330AM ET Morning News.txt,yes
+2010,cbs,cbs 10\October 10\100210\CBS 100210 0400AM ET World Report.txt,yes
+2010,cbs,cbs 10\October 10\100210\CBS 100210 0730PM CT World Report.txt,yes
+2010,cbs,cbs 10\October 10\100210\CBS 100210 1030AM ET Evening News.txt,yes
+2010,cbs,cbs 10\October 10\100510\CBS 100510 0400AM MT Breaking News.txt,no
+2010,cbs,cbs 10\October 10\100510\CBS 100510 0400AM MT Newsroom.txt,yes
+2010,cbs,cbs 10\October 10\100510\CBS 100510 0800AM MT Newsroom.txt,yes
+2010,cbs,cbs 10\October 10\101210\CBS 101210 0200AM PT World Report.txt,yes
+2010,cbs,cbs 10\October 10\101210\CBS 101210 0300PM PT World Report.txt,yes
+2010,cbs,cbs 10\October 10\101210\CBS 101210 0530PM ET World Report.txt,yes
+2010,cbs,cbs 10\October 10\101210\CBS 101210 0730AM MT World Report.txt,yes
+2010,cbs,cbs 10\October 10\101210\CBS 101210 0730PM CT World Report.txt,yes
+2010,cbs,cbs 10\October 10\101310\CBS 101310 0900AM CT Breaking News.txt,yes
+2010,cbs,cbs 10\October 10\101610\CBS 101610 0430AM ET World Report.txt,yes
+2010,cbs,cbs 10\October 10\101610\CBS 101610 0730PM PT Newsroom.txt,yes
+2010,cbs,cbs 10\October 10\102510\CBS 102510 1200AM ET Morning News.txt,yes
+2010,cbs,cbs 10\September 10\090310\CBS 090310 0330PM PT Morning News.txt,yes
+2010,cbs,cbs 10\September 10\090310\CBS 090310 0900AM PT Morning News.txt,no
+2010,cbs,cbs 10\September 10\090310\CBS 090310 0900PM ET Evening News.txt,yes
+2010,cbs,cbs 10\September 10\090510\CBS 090510 0430PM PT Breaking News.txt,no
+2010,cbs,cbs 10\September 10\090510\CBS 090510 0530PM PT Morning News.txt,no
+2010,cbs,cbs 10\September 10\090510\CBS 090510 0930AM MT World Report.txt,yes
+2010,cbs,cbs 10\September 10\090510\CBS 090510 1100AM CT Newsroom.txt,no
+2010,cbs,cbs 10\September 10\090710\CBS 090710 0330AM CT World Report.txt,yes
+2010,cbs,cbs 10\September 10\090710\CBS 090710 0330PM PT Breaking News.txt,yes
+2010,cbs,cbs 10\September 10\090710\CBS 090710 0430PM PT World Report.txt,yes
+2010,cbs,cbs 10\September 10\090710\CBS 090710 1000PM MT Newsroom.txt,yes
+2010,cbs,cbs 10\September 10\090710\CBS 090710 1130AM ET Newsroom.txt,yes
+2010,cbs,cbs 10\September 10\091210\CBS 091210 1030AM MT Breaking News.txt,yes
+2010,cbs,cbs 10\September 10\091210\CBS 091210 1100PM CT Evening News.txt,yes
+2010,cbs,cbs 10\September 10\091210\CBS 091210 1200PM MT Morning News.txt,yes
+2010,cbs,cbs 10\September 10\091910\CBS 091910 0200PM ET Breaking News.txt,yes
+2010,cbs,cbs 10\September 10\091910\CBS 091910 0230PM MT Evening News.txt,yes
+2010,cbs,cbs 10\September 10\091910\CBS 091910 0400AM MT World Report.txt,yes
+2010,cbs,cbs 10\September 10\091910\CBS 091910 0430PM ET Newsroom.txt,yes
+2010,cbs,cbs 10\September 10\091910\CBS 091910 0900PM CT Evening News.txt,no
+2010,cbs,cbs 10\September 10\092110\CBS 092110 0230AM PT World Report.txt,yes
+2010,cbs,cbs 10\September 10\092110\CBS 092110 0330PM CT Newsroom.txt,yes
+2010,cbs,cbs 10\September 10\092110\CBS 092110 0600AM MT Morning News.txt,yes
+2010,cbs,cbs 10\September 10\092110\CBS 092110 1200PM CT Evening News.txt,yes
+2010,cbs,cbs 10\September 10\092410\CBS 092410 0200PM PT Newsroom.txt,no
+2011,cbs,cbs 11\November 11\110211\CBS 110211 0530PM PT Newsroom.txt,yes
+2011,cbs,cbs 11\November 11\110511\CBS 110511 0530AM ET World Report.txt,yes
+2011,cbs,cbs 11\November 11\110511\CBS 110511 0530AM MT Newsroom.txt,no
+2011,cbs,cbs 11\November 11\110511\CBS 110511 1030PM ET World Report.txt,yes
+2011,cbs,cbs 11\November 11\111011\CBS 111011 0200PM ET World Report.txt,no
+2011,cbs,cbs 11\November 11\111011\CBS 111011 1100AM ET Morning News.txt,yes
+2011,cbs,cbs 11\November 11\111111\CBS 111111 1000PM MT Evening News.txt,yes
+2011,cbs,cbs 11\November 11\111111\CBS 111111 1230PM CT Newsroom.txt,yes
+2011,cbs,cbs 11\November 11\111211\CBS 111211 1230PM MT Evening News.txt,yes
+2011,cbs,cbs 11\November 11\111311\CBS 111311 0300PM PT Evening News.txt,yes
+2011,cbs,cbs 11\November 11\111311\CBS 111311 0600PM MT Evening News.txt,yes
+2011,cbs,cbs 11\November 11\111311\CBS 111311 0630PM ET World Report.txt,yes
+2011,cbs,cbs 11\November 11\111311\CBS 111311 1030AM PT Breaking News.txt,no
+2011,cbs,cbs 11\November 11\111711\CBS 111711 0900AM ET Evening News.txt,no
+2011,cbs,cbs 11\November 11\111711\CBS 111711 1200PM CT Breaking News.txt,no
+2011,cbs,cbs 11\November 11\112011\CBS 112011 0430AM PT World Report.txt,yes
+2011,cbs,cbs 11\November 11\112011\CBS 112011 1030PM ET Morning News.txt,no
+2011,cbs,cbs 11\November 11\112011\CBS 112011 1130AM CT Evening News.txt,no
+2011,cbs,cbs 11\November 11\112011\CBS 112011 1130AM MT Evening News.txt,yes
+2011,cbs,cbs 11\November 11\112511\CBS 112511 0200PM MT World Report.txt,no
+2011,cbs,cbs 11\November 11\112511\CBS 112511 0730PM PT Breaking News.txt,no
+2011,cbs,cbs 11\November 11\112511\CBS 112511 1200PM CT Morning News.txt,yes
+2011,cbs,cbs 11\November 11\112811\CBS 112811 0130PM PT Breaking News.txt,yes
+2011,cbs,cbs 11\November 11\112811\CBS 112811 0730PM ET World Report.txt,yes
+2011,cbs,cbs 11\October 11\101411\CBS 101411 0100AM MT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\101411\CBS 101411 0430AM PT Morning News.txt,yes
+2011,cbs,cbs 11\October 11\101411\CBS 101411 0430PM PT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\101411\CBS 101411 0530PM PT World Report.txt,yes
+2011,cbs,cbs 11\October 11\101411\CBS 101411 0930AM MT Breaking News.txt,no
+2011,cbs,cbs 11\October 11\101711\CBS 101711 0700PM CT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\101711\CBS 101711 0700PM ET Morning News.txt,yes
+2011,cbs,cbs 11\October 11\101911\CBS 101911 0700AM ET World Report.txt,yes
+2011,cbs,cbs 11\October 11\102011\CBS 102011 0300PM MT Evening News.txt,yes
+2011,cbs,cbs 11\October 11\102011\CBS 102011 0330PM CT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\102011\CBS 102011 0430AM ET Evening News.txt,no
+2011,cbs,cbs 11\October 11\102011\CBS 102011 0900PM CT Morning News.txt,yes
+2011,cbs,cbs 11\October 11\102011\CBS 102011 1200PM MT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\102111\CBS 102111 0300AM PT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\102111\CBS 102111 0630PM ET Breaking News.txt,yes
+2011,cbs,cbs 11\October 11\102111\CBS 102111 1000AM MT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\102111\CBS 102111 1100PM CT Newsroom.txt,yes
+2011,cbs,cbs 11\October 11\102711\CBS 102711 0400PM ET World Report.txt,yes
+2011,cbs,cbs 11\October 11\102711\CBS 102711 0630AM ET Breaking News.txt,yes
+2011,cbs,cbs 11\October 11\102711\CBS 102711 1130PM MT World Report.txt,yes
+2011,cbs,cbs 11\October 11\102711\CBS 102711 1130PM PT Breaking News.txt,yes
+2012,cbs,cbs 12\July 12\070512\CBS 070512 0300AM ET World Report.txt,yes
+2012,cbs,cbs 12\July 12\070512\CBS 070512 0500PM CT Breaking News.txt,yes
+2012,cbs,cbs 12\July 12\070512\CBS 070512 0630AM PT Breaking News.txt,yes
+2012,cbs,cbs 12\July 12\070512\CBS 070512 1230PM MT Evening News.txt,yes
+2012,cbs,cbs 12\July 12\070912\CBS 070912 0300PM CT World Report.txt,yes
+2012,cbs,cbs 12\July 12\070912\CBS 070912 0530PM ET Morning News.txt,yes
+2012,cbs,cbs 12\July 12\070912\CBS 070912 1100AM MT Morning News.txt,yes
+2012,cbs,cbs 12\July 12\071012\CBS 071012 0400AM PT Breaking News.txt,yes
+2012,cbs,cbs 12\July 12\071012\CBS 071012 0430PM PT World Report.txt,no
+2012,cbs,cbs 12\July 12\071012\CBS 071012 0530AM PT Newsroom.txt,yes
+2012,cbs,cbs 12\July 12\071012\CBS 071012 0700PM ET World Report.txt,yes
+2012,cbs,cbs 12\July 12\071012\CBS 071012 0730PM MT Evening News.txt,yes
+2012,cbs,cbs 12\July 12\071312\CBS 071312 0200AM ET Evening News.txt,no
+2012,cbs,cbs 12\July 12\071312\CBS 071312 0230AM PT World Report.txt,no
+2012,cbs,cbs 12\July 12\071312\CBS 071312 0930AM PT World Report.txt,yes
+2012,cbs,cbs 12\July 12\071912\CBS 071912 0130PM CT Morning News.txt,yes
+2012,cbs,cbs 12\July 12\071912\CBS 071912 0200AM ET Breaking News.txt,yes
+2012,cbs,cbs 12\July 12\071912\CBS 071912 0700PM ET World Report.txt,yes
+2012,cbs,cbs 12\July 12\072512\CBS 072512 0230AM CT World Report.txt,yes
+2012,cbs,cbs 12\July 12\072512\CBS 072512 0730PM CT World Report.txt,yes
+2012,cbs,cbs 12\July 12\072512\CBS 072512 0800AM PT Newsroom.txt,yes
+2012,cbs,cbs 12\July 12\072512\CBS 072512 1000AM PT Newsroom.txt,yes
+2012,cbs,cbs 12\July 12\072512\CBS 072512 1100AM PT Evening News.txt,yes
+2012,cbs,cbs 12\July 12\072812\CBS 072812 0130AM MT Evening News.txt,yes
+2012,cbs,cbs 12\July 12\072812\CBS 072812 0500AM MT Breaking News.txt,no
+2012,cbs,cbs 12\July 12\072812\CBS 072812 0630AM MT Evening News.txt,yes
+2012,cbs,cbs 12\July 12\072812\CBS 072812 0800PM CT Newsroom.txt,yes
+2012,cbs,cbs 12\November 12\110312\CBS 110312 0430AM CT Evening News.txt,yes
+2012,cbs,cbs 12\November 12\110312\CBS 110312 0830AM CT Morning News.txt,yes
+2012,cbs,cbs 12\November 12\111012\CBS 111012 0130AM PT Newsroom.txt,yes
+2012,cbs,cbs 12\November 12\111012\CBS 111012 0300PM MT World Report.txt,yes
+2012,cbs,cbs 12\November 12\111012\CBS 111012 0800PM ET Evening News.txt,yes
+2012,cbs,cbs 12\November 12\111012\CBS 111012 1130PM ET Newsroom.txt,no
+2012,cbs,cbs 12\November 12\111112\CBS 111112 1030PM MT Evening News.txt,no
+2012,cbs,cbs 12\November 12\112012\CBS 112012 0930AM CT Newsroom.txt,yes
+2012,cbs,cbs 12\November 12\112512\CBS 112512 0530AM CT Newsroom.txt,yes
+2012,cbs,cbs 12\November 12\112612\CBS 112612 0900PM CT World Report.txt,yes
+2008,cnn,cnn 08\August 08\080208\CNN 080208 0500AM ET World Report.txt,yes
+2008,cnn,cnn 08\August 08\080208\CNN 080208 0730PM MT Evening News.txt,no
+2008,cnn,cnn 08\August 08\080208\CNN 080208 0930AM ET Newsroom.txt,no
+2008,cnn,cnn 08\August 08\080208\CNN 080208 1230AM MT Evening News.txt,no
+2008,cnn,cnn 08\August 08\080308\CNN 080308 0430AM CT World Report.txt,yes
+2008,cnn,cnn 08\August 08\080308\CNN 080308 1030AM MT Newsroom.txt,no
+2008,cnn,cnn 08\August 08\080308\CNN 080308 1030PM MT Newsroom.txt,no
+2008,cnn,cnn 08\August 08\080308\CNN 080308 1130AM CT Breaking News.txt,yes
+2008,cnn,cnn 08\August 08\080308\CNN 080308 1230AM ET Breaking News.txt,yes
+2008,cnn,cnn 08\August 08\080408\CNN 080408 0130AM PT World Report.txt,no
+2008,cnn,cnn 08\August 08\080408\CNN 080408 0230PM MT Morning News.txt,yes
+2008,cnn,cnn 08\August 08\081308\CNN 081308 0630PM MT World Report.txt,yes
+2008,cnn,cnn 08\August 08\081308\CNN 081308 0900AM ET Morning News.txt,yes
+2008,cnn,cnn 08\August 08\081308\CNN 081308 0930AM PT Morning News.txt,yes
+2008,cnn,cnn 08\August 08\081408\CNN 081408 0630PM PT Breaking News.txt,yes
+2008,cnn,cnn 08\August 08\081808\CNN 081808 0200AM CT Newsroom.txt,yes
+2008,cnn,cnn 08\August 08\081808\CNN 081808 1000AM ET World Report.txt,yes
+2008,cnn,cnn 08\August 08\081808\CNN 081808 1000AM PT World Report.txt,no
+2008,cnn,cnn 08\August 08\082208\CNN 082208 0130AM ET Breaking News.txt,yes
+2008,cnn,cnn 08\August 08\082208\CNN 082208 0200PM PT Newsroom.txt,yes
+2008,cnn,cnn 08\August 08\082208\CNN 082208 0730PM PT Evening News.txt,no
+2008,cnn,cnn 08\August 08\082508\CNN 082508 0130AM PT Breaking News.txt,yes
+2008,cnn,cnn 08\August 08\082508\CNN 082508 0400AM ET Morning News.txt,no
+2008,cnn,cnn 08\July 08\070108\CNN 070108 0930AM MT Morning News.txt,no
+2008,cnn,cnn 08\July 08\070508\CNN 070508 0700AM MT Newsroom.txt,yes
+2008,cnn,cnn 08\July 08\071108\CNN 071108 0100PM ET Breaking News.txt,no
+2008,cnn,cnn 08\July 08\071108\CNN 071108 0430AM CT Morning News.txt,yes
+2008,cnn,cnn 08\July 08\071108\CNN 071108 0500PM MT World Report.txt,yes
+2008,cnn,cnn 08\July 08\071108\CNN 071108 0900PM PT Morning News.txt,yes
+2008,cnn,cnn 08\July 08\071608\CNN 071608 0300PM CT Evening News.txt,no
+2008,cnn,cnn 08\July 08\071708\CNN 071708 0230AM MT Morning News.txt,no
+2008,cnn,cnn 08\July 08\072508\CNN 072508 0130AM MT World Report.txt,yes
+2008,cnn,cnn 08\July 08\072508\CNN 072508 0400AM ET World Report.txt,yes
+2008,cnn,cnn 08\July 08\072508\CNN 072508 0430AM PT Evening News.txt,yes
+2008,cnn,cnn 08\July 08\072508\CNN 072508 0730PM CT Evening News.txt,yes
+2008,cnn,cnn 08\July 08\072508\CNN 072508 1230AM CT Breaking News.txt,yes
+2008,cnn,cnn 08\October 08\100108\CNN 100108 0230PM MT Morning News.txt,no
+2008,cnn,cnn 08\October 08\100108\CNN 100108 0400AM CT Newsroom.txt,no
+2008,cnn,cnn 08\October 08\100108\CNN 100108 0430PM PT Morning News.txt,no
+2008,cnn,cnn 08\October 08\100108\CNN 100108 1030PM ET Newsroom.txt,yes
+2008,cnn,cnn 08\October 08\100108\CNN 100108 1200AM ET Breaking News.txt,yes
+2008,cnn,cnn 08\October 08\100308\CNN 100308 0330AM ET Newsroom.txt,yes
+2008,cnn,cnn 08\October 08\100308\CNN 100308 0630PM PT Newsroom.txt,yes
+2008,cnn,cnn 08\October 08\100308\CNN 100308 1030AM ET Breaking News.txt,yes
+2008,cnn,cnn 08\October 08\100308\CNN 100308 1130AM MT Morning News.txt,yes
+2008,cnn,cnn 08\October 08\100308\CNN 100308 1230AM CT Evening News.txt,yes
+2008,cnn,cnn 08\October 08\100908\CNN 100908 0930PM CT Morning News.txt,yes
+2008,cnn,cnn 08\October 08\102308\CNN 102308 0300PM CT World Report.txt,yes
+2008,cnn,cnn 08\October 08\102308\CNN 102308 0330AM CT Newsroom.txt,yes
+2008,cnn,cnn 08\October 08\102308\CNN 102308 0630AM PT Newsroom.txt,no
+2008,cnn,cnn 08\October 08\102408\CNN 102408 0400AM CT Newsroom.txt,no
+2008,cnn,cnn 08\October 08\102408\CNN 102408 0830AM PT Breaking News.txt,yes
+2008,cnn,cnn 08\October 08\102408\CNN 102408 0830PM PT Morning News.txt,no
+2008,cnn,cnn 08\October 08\102808\CNN 102808 0230PM CT Evening News.txt,yes
+2010,cnn,cnn 10\August 10\080210\CNN 080210 0200AM ET Breaking News.txt,yes
+2010,cnn,cnn 10\August 10\080210\CNN 080210 0630AM MT Morning News.txt,yes
+2010,cnn,cnn 10\August 10\080210\CNN 080210 0900PM MT Evening News.txt,no
+2010,cnn,cnn 10\August 10\080210\CNN 080210 1030AM ET Newsroom.txt,no
+2010,cnn,cnn 10\August 10\080210\CNN 080210 1130AM MT World Report.txt,no
+2010,cnn,cnn 10\August 10\080510\CNN 080510 0330PM CT Newsroom.txt,no
+2010,cnn,cnn 10\August 10\080510\CNN 080510 0730AM CT World Report.txt,no
+2010,cnn,cnn 10\August 10\080510\CNN 080510 0800AM MT Breaking News.txt,yes
+2010,cnn,cnn 10\August 10\080510\CNN 080510 0800PM CT Breaking News.txt,no
+2010,cnn,cnn 10\August 10\080510\CNN 080510 0800PM CT Evening News.txt,yes
+2010,cnn,cnn 10\August 10\080710\CNN 080710 1030AM MT Newsroom.txt,no
+2010,cnn,cnn 10\August 10\080910\CNN 080910 0600PM PT Evening News.txt,yes
+2010,cnn,cnn 10\August 10\081010\CNN 081010 0800AM MT World Report.txt,yes
+2010,cnn,cnn 10\August 10\081010\CNN 081010 0830AM PT Evening News.txt,no
+2010,cnn,cnn 10\August 10\081010\CNN 081010 1230AM CT Evening News.txt,yes
+2010,cnn,cnn 10\August 10\081110\CNN 081110 0100AM CT Breaking News.txt,yes
+2010,cnn,cnn 10\August 10\081110\CNN 081110 0130AM ET Newsroom.txt,yes
+2010,cnn,cnn 10\August 10\081110\CNN 081110 0430AM MT Evening News.txt,yes
+2010,cnn,cnn 10\August 10\081110\CNN 081110 1030PM PT Morning News.txt,yes
+2010,cnn,cnn 10\August 10\081710\CNN 081710 0130AM ET Evening News.txt,yes
+2010,cnn,cnn 10\August 10\081710\CNN 081710 0530AM ET Newsroom.txt,no
+2010,cnn,cnn 10\August 10\081710\CNN 081710 0530PM MT World Report.txt,yes
+2010,cnn,cnn 10\August 10\081710\CNN 081710 0730PM MT Newsroom.txt,no
+2010,cnn,cnn 10\August 10\081710\CNN 081710 1000AM MT Morning News.txt,no
+2010,cnn,cnn 10\August 10\081810\CNN 081810 0200AM CT Breaking News.txt,no
+2010,cnn,cnn 10\August 10\081910\CNN 081910 0100AM CT Morning News.txt,yes
+2010,cnn,cnn 10\August 10\081910\CNN 081910 0900AM MT Evening News.txt,yes
+2010,cnn,cnn 10\August 10\082410\CNN 082410 0100PM PT Newsroom.txt,yes
+2010,cnn,cnn 10\August 10\082410\CNN 082410 0700PM MT Newsroom.txt,no
+2010,cnn,cnn 10\August 10\082410\CNN 082410 0900AM PT Morning News.txt,no
+2010,cnn,cnn 10\August 10\082410\CNN 082410 1030AM ET Evening News.txt,no
+2010,cnn,cnn 10\July 10\070310\CNN 070310 0530PM PT Morning News.txt,yes
+2010,cnn,cnn 10\July 10\070310\CNN 070310 0730PM ET Morning News.txt,yes
+2010,cnn,cnn 10\July 10\070310\CNN 070310 1100PM ET Breaking News.txt,no
+2010,cnn,cnn 10\July 10\070310\CNN 070310 1200AM PT Newsroom.txt,yes
+2010,cnn,cnn 10\July 10\070510\CNN 070510 0830AM CT Breaking News.txt,yes
+2010,cnn,cnn 10\July 10\070510\CNN 070510 1000PM ET Evening News.txt,no
+2010,cnn,cnn 10\July 10\070910\CNN 070910 1230AM MT Morning News.txt,yes
+2010,cnn,cnn 10\July 10\071310\CNN 071310 0230AM CT Newsroom.txt,no
+2010,cnn,cnn 10\July 10\071310\CNN 071310 0230PM PT Breaking News.txt,no
+2010,cnn,cnn 10\July 10\071310\CNN 071310 0530PM CT Breaking News.txt,yes
+2010,cnn,cnn 10\July 10\071310\CNN 071310 1200PM MT Morning News.txt,yes
+2010,cnn,cnn 10\July 10\071310\CNN 071310 1230AM MT World Report.txt,yes
+2010,cnn,cnn 10\July 10\071410\CNN 071410 0400AM MT Breaking News.txt,no
+2010,cnn,cnn 10\July 10\071410\CNN 071410 1130AM CT Breaking News.txt,no
+2010,cnn,cnn 10\July 10\071610\CNN 071610 0400PM ET Morning News.txt,yes
+2010,cnn,cnn 10\July 10\071610\CNN 071610 0630PM PT Breaking News.txt,yes
+2010,cnn,cnn 10\July 10\071610\CNN 071610 1030AM CT Morning News.txt,yes
+2010,cnn,cnn 10\July 10\071610\CNN 071610 1030PM PT Morning News.txt,no
+2010,cnn,cnn 10\July 10\071610\CNN 071610 1130PM CT Newsroom.txt,no
+2010,cnn,cnn 10\July 10\071910\CNN 071910 0200AM PT Newsroom.txt,no
+2010,cnn,cnn 10\July 10\071910\CNN 071910 0500PM CT Morning News.txt,no
+2010,cnn,cnn 10\July 10\071910\CNN 071910 0600PM PT World Report.txt,yes
+2010,cnn,cnn 10\July 10\071910\CNN 071910 0930PM PT Evening News.txt,yes
+2010,cnn,cnn 10\July 10\072110\CNN 072110 1200AM PT Evening News.txt,no
+2010,cnn,cnn 10\July 10\072310\CNN 072310 0530AM ET Evening News.txt,yes
+2010,cnn,cnn 10\July 10\072310\CNN 072310 1100PM PT Breaking News.txt,yes
+2010,cnn,cnn 10\July 10\072610\CNN 072610 0130AM CT Newsroom.txt,yes
+2010,cnn,cnn 10\July 10\072610\CNN 072610 0530AM CT Breaking News.txt,yes
+2010,cnn,cnn 10\July 10\072610\CNN 072610 0900AM MT Morning News.txt,yes
+2010,cnn,cnn 10\July 10\072610\CNN 072610 1100AM ET World Report.txt,yes
+2010,cnn,cnn 10\November 10\110110\CNN 110110 1030PM PT Evening News.txt,no
+2010,cnn,cnn 10\November 10\110210\CNN 110210 1130AM MT Evening News.txt,no
+2010,cnn,cnn 10\November 10\110410\CNN 110410 0430PM CT Newsroom.txt,no
+2010,cnn,cnn 10\November 10\110410\CNN 110410 0600AM CT Morning News.txt,yes
+2010,cnn,cnn 10\November 10\110410\CNN 110410 0630AM ET Evening News.txt,yes
+2010,cnn,cnn 10\November 10\110410\CNN 110410 0630AM ET World Report.txt,no
+2010,cnn,cnn 10\November 10\110410\CNN 110410 1030PM PT Morning News.txt,yes
+2010,cnn,cnn 10\November 10\111610\CNN 111610 0900AM ET Newsroom.txt,yes
+2010,cnn,cnn 10\November 10\111810\CNN 111810 0300PM CT Breaking News.txt,no
+2010,cnn,cnn 10\November 10\111810\CNN 111810 0500PM ET Newsroom.txt,no
+2010,cnn,cnn 10\November 10\111810\CNN 111810 0530AM ET Newsroom.txt,yes
+2010,cnn,cnn 10\November 10\111810\CNN 111810 0800AM CT Newsroom.txt,no
+2010,cnn,cnn 10\November 10\111810\CNN 111810 1100AM MT World Report.txt,yes
+2010,cnn,cnn 10\November 10\112110\CNN 112110 0100AM CT World Report.txt,yes
+2010,cnn,cnn 10\November 10\112110\CNN 112110 0200PM PT Breaking News.txt,yes
+2010,cnn,cnn 10\November 10\112110\CNN 112110 0330PM CT Breaking News.txt,yes
+2010,cnn,cnn 10\November 10\112110\CNN 112110 1130PM PT World Report.txt,yes
+2010,cnn,cnn 10\November 10\112310\CNN 112310 0630PM PT World Report.txt,yes
+2010,cnn,cnn 10\November 10\112310\CNN 112310 1100AM ET Evening News.txt,no
+2010,cnn,cnn 10\November 10\112310\CNN 112310 1230AM ET Morning News.txt,no
+2010,cnn,cnn 10\November 10\112510\CNN 112510 0530AM MT Breaking News.txt,no
+2010,cnn,cnn 10\November 10\112510\CNN 112510 0630AM PT Morning News.txt,no
+2010,cnn,cnn 10\November 10\112710\CNN 112710 0530AM ET Breaking News.txt,yes
+2010,cnn,cnn 10\November 10\112710\CNN 112710 1030PM ET World Report.txt,no
+2010,cnn,cnn 10\September 10\090310\CNN 090310 0330AM CT Morning News.txt,no
+2010,cnn,cnn 10\September 10\090310\CNN 090310 0630AM ET World Report.txt,no
+2010,cnn,cnn 10\September 10\090310\CNN 090310 1030AM CT Evening News.txt,no
+2010,cnn,cnn 10\September 10\090910\CNN 090910 0100PM CT World Report.txt,no
+2010,cnn,cnn 10\September 10\090910\CNN 090910 0530PM MT Breaking News.txt,no
+2010,cnn,cnn 10\September 10\090910\CNN 090910 0600AM CT World Report.txt,yes
+2010,cnn,cnn 10\September 10\091610\CNN 091610 0130PM ET World Report.txt,yes
+2010,cnn,cnn 10\September 10\091610\CNN 091610 0200PM ET World Report.txt,yes
+2010,cnn,cnn 10\September 10\091610\CNN 091610 0300PM CT Morning News.txt,yes
+2010,cnn,cnn 10\September 10\091610\CNN 091610 0400AM PT Newsroom.txt,no
+2010,cnn,cnn 10\September 10\091610\CNN 091610 0600AM CT Breaking News.txt,no
+2010,cnn,cnn 10\September 10\092410\CNN 092410 0830PM MT Newsroom.txt,yes
+2011,cnn,cnn 11\August 11\080211\CNN 080211 0200PM CT Breaking News.txt,no
+2011,cnn,cnn 11\August 11\080211\CNN 080211 0800PM ET Evening News.txt,yes
+2011,cnn,cnn 11\August 11\080211\CNN 080211 0830PM PT Newsroom.txt,yes
+2011,cnn,cnn 11\August 11\080211\CNN 080211 1230PM PT Evening News.txt,yes
+2011,cnn,cnn 11\August 11\080311\CNN 080311 0830PM ET Newsroom.txt,yes
+2011,cnn,cnn 11\August 11\080311\CNN 080311 1130PM MT World Report.txt,yes
+2011,cnn,cnn 11\August 11\081011\CNN 081011 0230AM MT Newsroom.txt,yes
+2011,cnn,cnn 11\August 11\081011\CNN 081011 1030PM PT Newsroom.txt,no
+2011,cnn,cnn 11\August 11\081211\CNN 081211 0100AM MT World Report.txt,yes
+2011,cnn,cnn 11\August 11\081211\CNN 081211 0630AM ET World Report.txt,no
+2011,cnn,cnn 11\August 11\081211\CNN 081211 0900AM PT Newsroom.txt,no
+2011,cnn,cnn 11\August 11\081211\CNN 081211 1030AM ET World Report.txt,no
+2011,cnn,cnn 11\August 11\081211\CNN 081211 1130PM CT Morning News.txt,no
+2011,cnn,cnn 11\August 11\081311\CNN 081311 0230PM CT Morning News.txt,yes
+2011,cnn,cnn 11\August 11\081311\CNN 081311 0230PM ET World Report.txt,no
+2011,cnn,cnn 11\August 11\081311\CNN 081311 0430AM PT Morning News.txt,yes
+2011,cnn,cnn 11\August 11\081311\CNN 081311 0800PM PT Evening News.txt,yes
+2011,cnn,cnn 11\August 11\081811\CNN 081811 0100PM ET Newsroom.txt,yes
+2011,cnn,cnn 11\August 11\081811\CNN 081811 0630PM ET Evening News.txt,no
+2011,cnn,cnn 11\August 11\082311\CNN 082311 1030AM CT Breaking News.txt,yes
+2011,cnn,cnn 11\August 11\082611\CNN 082611 0230PM CT Morning News.txt,yes
+2011,cnn,cnn 11\August 11\082611\CNN 082611 0300AM PT Evening News.txt,yes
+2011,cnn,cnn 11\August 11\082611\CNN 082611 0500AM MT Evening News.txt,yes
+2011,cnn,cnn 11\August 11\082611\CNN 082611 1030AM ET Breaking News.txt,yes
+2011,cnn,cnn 11\July 11\070511\CNN 070511 1000AM MT World Report.txt,no
+2011,cnn,cnn 11\July 11\070611\CNN 070611 0700PM MT Breaking News.txt,yes
+2011,cnn,cnn 11\July 11\070611\CNN 070611 0900AM CT Newsroom.txt,yes
+2011,cnn,cnn 11\July 11\070611\CNN 070611 1030PM ET Newsroom.txt,yes
+2011,cnn,cnn 11\July 11\070611\CNN 070611 1200PM MT Breaking News.txt,yes
+2011,cnn,cnn 11\July 11\070811\CNN 070811 0400AM ET Morning News.txt,yes
+2011,cnn,cnn 11\July 11\070811\CNN 070811 0630PM PT World Report.txt,yes
+2011,cnn,cnn 11\July 11\070811\CNN 070811 1130PM CT Breaking News.txt,no
+2011,cnn,cnn 11\July 11\070911\CNN 070911 1100AM PT World Report.txt,yes
+2011,cnn,cnn 11\July 11\071411\CNN 071411 0700AM ET Breaking News.txt,yes
+2011,cnn,cnn 11\July 11\071411\CNN 071411 0700PM MT Newsroom.txt,yes
+2011,cnn,cnn 11\July 11\071411\CNN 071411 0930AM MT Breaking News.txt,no
+2011,cnn,cnn 11\July 11\071811\CNN 071811 0100PM PT Evening News.txt,yes
+2011,cnn,cnn 11\July 11\071811\CNN 071811 0330AM ET Evening News.txt,no
+2011,cnn,cnn 11\July 11\071811\CNN 071811 0800AM ET Morning News.txt,no
+2011,cnn,cnn 11\July 11\071811\CNN 071811 1130PM ET Newsroom.txt,yes
+2011,cnn,cnn 11\July 11\071911\CNN 071911 0430PM CT World Report.txt,yes
+2011,cnn,cnn 11\July 11\071911\CNN 071911 0500PM MT Morning News.txt,yes
+2011,cnn,cnn 11\July 11\071911\CNN 071911 0630AM ET Newsroom.txt,yes
+2011,cnn,cnn 11\July 11\071911\CNN 071911 0830AM MT Newsroom.txt,yes
+2011,cnn,cnn 11\July 11\071911\CNN 071911 1030AM PT Breaking News.txt,no
+2011,cnn,cnn 11\July 11\072411\CNN 072411 0130PM ET World Report.txt,no
+2011,cnn,cnn 11\July 11\072711\CNN 072711 0230AM ET Breaking News.txt,yes
+2011,cnn,cnn 11\July 11\072711\CNN 072711 0900PM CT Morning News.txt,no
+2011,cnn,cnn 11\October 11\100511\CNN 100511 0500PM PT Evening News.txt,no
+2011,cnn,cnn 11\October 11\100511\CNN 100511 1100PM CT Newsroom.txt,no
+2011,cnn,cnn 11\October 11\100911\CNN 100911 0500AM CT Breaking News.txt,yes
+2011,cnn,cnn 11\October 11\100911\CNN 100911 0900PM ET Breaking News.txt,yes
+2011,cnn,cnn 11\October 11\100911\CNN 100911 1000PM MT World Report.txt,yes
+2011,cnn,cnn 11\October 11\101911\CNN 101911 0630PM PT Evening News.txt,no
+2011,cnn,cnn 11\October 11\102011\CNN 102011 0300AM ET Breaking News.txt,yes
+2011,cnn,cnn 11\October 11\102011\CNN 102011 0430PM MT Morning News.txt,no
+2011,cnn,cnn 11\October 11\102011\CNN 102011 0600AM ET Morning News.txt,yes
+2008,fox,fox 08\August 08\080108\FOX 080108 0530AM ET Newsroom.txt,no
+2008,fox,fox 08\August 08\080108\FOX 080108 0630PM PT World Report.txt,yes
+2008,fox,fox 08\August 08\080108\FOX 080108 0900AM MT World Report.txt,yes
+2008,fox,fox 08\August 08\080208\FOX 080208 0900PM ET Morning News.txt,no
+2008,fox,fox 08\August 08\080208\FOX 080208 1000AM MT Morning News.txt,yes
+2008,fox,fox 08\August 08\080208\FOX 080208 1100AM PT World Report.txt,yes
+2008,fox,fox 08\August 08\080208\FOX 080208 1130AM CT Breaking News.txt,no
+2008,fox,fox 08\August 08\080208\FOX 080208 1230AM CT Morning News.txt,no
+2008,fox,fox 08\August 08\080308\FOX 080308 0330PM PT Breaking News.txt,yes
+2008,fox,fox 08\August 08\080308\FOX 080308 0430AM PT Morning News.txt,yes
+2008,fox,fox 08\August 08\080308\FOX 080308 1000AM PT World Report.txt,yes
+2008,fox,fox 08\August 08\080308\FOX 080308 1200PM ET World Report.txt,yes
+2008,fox,fox 08\August 08\080608\FOX 080608 0800PM ET Breaking News.txt,no
+2008,fox,fox 08\August 08\080608\FOX 080608 0800PM MT Morning News.txt,no
+2008,fox,fox 08\August 08\080608\FOX 080608 1100AM ET Breaking News.txt,no
+2008,fox,fox 08\August 08\080908\FOX 080908 0730AM ET Morning News.txt,no
+2008,fox,fox 08\August 08\081808\FOX 081808 1200AM CT Newsroom.txt,yes
+2008,fox,fox 08\August 08\082408\FOX 082408 0100PM ET Newsroom.txt,no
+2008,fox,fox 08\August 08\082408\FOX 082408 0630PM ET Newsroom.txt,yes
+2008,fox,fox 08\August 08\082408\FOX 082408 1030AM CT World Report.txt,yes
+2008,fox,fox 08\November 08\110408\FOX 110408 0230AM MT Newsroom.txt,no
+2008,fox,fox 08\November 08\110408\FOX 110408 0400AM MT Evening News.txt,yes
+2008,fox,fox 08\November 08\110508\FOX 110508 0900AM CT Morning News.txt,yes
+2008,fox,fox 08\November 08\110708\FOX 110708 0400AM ET Morning News.txt,yes
+2008,fox,fox 08\November 08\110708\FOX 110708 0600PM ET Newsroom.txt,yes
+2008,fox,fox 08\November 08\110708\FOX 110708 0600PM MT Morning News.txt,yes
+2008,fox,fox 08\November 08\111308\FOX 111308 0200AM CT Morning News.txt,no
+2008,fox,fox 08\November 08\111308\FOX 111308 0830AM PT Morning News.txt,no
+2008,fox,fox 08\November 08\111308\FOX 111308 0900AM PT Morning News.txt,no
+2008,fox,fox 08\November 08\111308\FOX 111308 0900PM ET Breaking News.txt,yes
+2008,fox,fox 08\November 08\111308\FOX 111308 1230PM PT Evening News.txt,no
+2008,fox,fox 08\November 08\111508\FOX 111508 0300PM MT Newsroom.txt,yes
+2008,fox,fox 08\November 08\111508\FOX 111508 0900AM PT Newsroom.txt,yes
+2008,fox,fox 08\November 08\111608\FOX 111608 0400AM ET World Report.txt,no
+2008,fox,fox 08\November 08\111908\FOX 111908 0430PM ET Newsroom.txt,yes
+2008,fox,fox 08\November 08\111908\FOX 111908 0500PM ET World Report.txt,yes
+2008,fox,fox 08\November 08\111908\FOX 111908 0600AM MT Breaking News.txt,yes
+2008,fox,fox 08\November 08\111908\FOX 111908 0900AM MT Breaking News.txt,yes
+2008,fox,fox 08\November 08\111908\FOX 111908 1000AM ET Newsroom.txt,no
+2008,fox,fox 08\November 08\112508\FOX 112508 0630AM MT Evening News.txt,no
+2008,fox,fox 08\November 08\112508\FOX 112508 1200PM CT Morning News.txt,no
+2008,fox,fox 08\November 08\112608\FOX 112608 0430PM CT Newsroom.txt,yes
+2008,fox,fox 08\November 08\112608\FOX 112608 1030AM MT World Report.txt,yes
+2008,fox,fox 08\November 08\112708\FOX 112708 0200PM CT Evening News.txt,yes
+2008,fox,fox 08\October 08\100608\FOX 100608 0200PM ET Morning News.txt,yes
+2008,fox,fox 08\October 08\100608\FOX 100608 0300PM CT Evening News.txt,no
+2008,fox,fox 08\October 08\100608\FOX 100608 0300PM ET Newsroom.txt,yes
+2008,fox,fox 08\October 08\100608\FOX 100608 0900AM MT Evening News.txt,no
+2008,fox,fox 08\October 08\100608\FOX 100608 1230PM MT World Report.txt,yes
+2008,fox,fox 08\October 08\101008\FOX 101008 0630AM ET World Report.txt,yes
+2008,fox,fox 08\October 08\101008\FOX 101008 0700AM PT Breaking News.txt,no
+2008,fox,fox 08\October 08\101008\FOX 101008 0730PM PT Newsroom.txt,yes
+2008,fox,fox 08\October 08\101008\FOX 101008 1030AM CT Newsroom.txt,yes
+2008,fox,fox 08\October 08\101008\FOX 101008 1030AM PT Newsroom.txt,yes
+2008,fox,fox 08\October 08\102508\FOX 102508 0500PM MT Newsroom.txt,yes
+2008,fox,fox 08\October 08\102608\FOX 102608 0300AM MT World Report.txt,no
+2008,fox,fox 08\October 08\102608\FOX 102608 0530AM ET Morning News.txt,yes
+2008,fox,fox 08\October 08\102608\FOX 102608 0830AM ET Newsroom.txt,yes
+2008,fox,fox 08\October 08\102608\FOX 102608 1030AM MT Evening News.txt,no
+2008,fox,fox 08\September 08\090208\FOX 090208 0600PM CT Breaking News.txt,no
+2008,fox,fox 08\September 08\090908\FOX 090908 1000PM CT Breaking News.txt,no
+2008,fox,fox 08\September 08\091108\FOX 091108 0200AM MT Newsroom.txt,yes
+2008,fox,fox 08\September 08\091108\FOX 091108 0300AM ET Morning News.txt,no
+2008,fox,fox 08\September 08\091108\FOX 091108 0300PM ET World Report.txt,no
+2008,fox,fox 08\September 08\091108\FOX 091108 1000AM MT Newsroom.txt,yes
+2008,fox,fox 08\September 08\091408\FOX 091408 0230AM PT Newsroom.txt,no
+2008,fox,fox 08\September 08\091408\FOX 091408 0330AM PT World Report.txt,no
+2008,fox,fox 08\September 08\091408\FOX 091408 0400AM CT Morning News.txt,no
+2008,fox,fox 08\September 08\091608\FOX 091608 0100PM PT Breaking News.txt,yes
+2008,fox,fox 08\September 08\091608\FOX 091608 0630PM PT Evening News.txt,yes
+2008,fox,fox 08\September 08\091608\FOX 091608 0800AM ET Morning News.txt,yes
+2008,fox,fox 08\September 08\091608\FOX 091608 0800AM PT Breaking News.txt,yes
+2008,fox,fox 08\September 08\091708\FOX 091708 0730AM ET World Report.txt,no
+2008,fox,fox 08\September 08\091708\FOX 091708 0830AM PT Breaking News.txt,no
+2008,fox,fox 08\September 08\091708\FOX 091708 1000PM ET Morning News.txt,yes
+2008,fox,fox 08\September 08\091808\FOX 091808 0200AM CT Breaking News.txt,yes
+2008,fox,fox 08\September 08\091808\FOX 091808 0200AM MT Newsroom.txt,yes
+2008,fox,fox 08\September 08\091808\FOX 091808 0300PM MT Breaking News.txt,yes
+2008,fox,fox 08\September 08\091808\FOX 091808 0430AM CT Morning News.txt,yes
+2008,fox,fox 08\September 08\091808\FOX 091808 0700PM PT World Report.txt,yes
+2008,fox,fox 08\September 08\092808\FOX 092808 0300AM CT Breaking News.txt,no
+2008,fox,fox 08\September 08\092808\FOX 092808 0900PM CT World Report.txt,yes
+2011,fox,fox 11\August 11\080411\FOX 080411 0800PM CT World Report.txt,yes
+2011,fox,fox 11\August 11\080411\FOX 080411 0900AM ET World Report.txt,yes
+2011,fox,fox 11\August 11\080411\FOX 080411 1000AM MT Breaking News.txt,yes
+2011,fox,fox 11\August 11\080411\FOX 080411 1130PM PT World Report.txt,yes
+2011,fox,fox 11\August 11\080411\FOX 080411 1200AM ET Evening News.txt,yes
+2011,fox,fox 11\August 11\080511\FOX 080511 0100AM ET Breaking News.txt,yes
+2011,fox,fox 11\August 11\080511\FOX 080511 0730PM CT World Report.txt,no
+2011,fox,fox 11\August 11\080611\FOX 080611 0200AM CT Morning News.txt,no
+2011,fox,fox 11\August 11\080611\FOX 080611 0330AM CT World Report.txt,no
+2011,fox,fox 11\August 11\080711\FOX 080711 0100AM ET Newsroom.txt,yes
+2011,fox,fox 11\August 11\080711\FOX 080711 0700AM ET Newsroom.txt,yes
+2011,fox,fox 11\August 11\080711\FOX 080711 0700AM MT World Report.txt,yes
+2011,fox,fox 11\August 11\080711\FOX 080711 0800PM MT Newsroom.txt,yes
+2011,fox,fox 11\August 11\080711\FOX 080711 0830AM CT Evening News.txt,yes
+2011,fox,fox 11\August 11\080811\FOX 080811 0700AM ET Breaking News.txt,no
+2011,fox,fox 11\August 11\080811\FOX 080811 0730PM MT Morning News.txt,yes
+2011,fox,fox 11\August 11\080811\FOX 080811 1130AM ET World Report.txt,yes
+2011,fox,fox 11\August 11\081211\FOX 081211 0230PM ET Evening News.txt,yes
+2011,fox,fox 11\August 11\081211\FOX 081211 0930AM ET Evening News.txt,no
+2011,fox,fox 11\August 11\081811\FOX 081811 0130PM MT Newsroom.txt,yes
+2011,fox,fox 11\August 11\081811\FOX 081811 0830PM PT Newsroom.txt,yes
+2011,fox,fox 11\August 11\081811\FOX 081811 0900PM CT Breaking News.txt,no
+2011,fox,fox 11\August 11\082011\FOX 082011 0900PM PT Evening News.txt,yes
+2011,fox,fox 11\August 11\082811\FOX 082811 1230PM CT Morning News.txt,yes
+2011,fox,fox 11\July 11\070111\FOX 070111 0300AM ET Breaking News.txt,no
+2011,fox,fox 11\July 11\070111\FOX 070111 0300AM ET Morning News.txt,yes
+2011,fox,fox 11\July 11\070111\FOX 070111 0530AM PT Newsroom.txt,no
+2011,fox,fox 11\July 11\070211\FOX 070211 0500AM PT World Report.txt,yes
+2011,fox,fox 11\July 11\070211\FOX 070211 0700AM PT Newsroom.txt,no
+2011,fox,fox 11\July 11\070211\FOX 070211 0930AM MT World Report.txt,yes
+2011,fox,fox 11\July 11\070511\FOX 070511 0100PM PT Breaking News.txt,yes
+2011,fox,fox 11\July 11\070511\FOX 070511 0130PM CT Evening News.txt,yes
+2011,fox,fox 11\July 11\070511\FOX 070511 0330PM MT Morning News.txt,no
+2011,fox,fox 11\July 11\070511\FOX 070511 0530AM CT Newsroom.txt,yes
+2011,fox,fox 11\July 11\070511\FOX 070511 1030AM CT Morning News.txt,no
+2011,fox,fox 11\July 11\070611\FOX 070611 1230AM MT Evening News.txt,yes
+2011,fox,fox 11\July 11\070911\FOX 070911 0300AM PT Breaking News.txt,yes
+2011,fox,fox 11\July 11\070911\FOX 070911 0600AM ET World Report.txt,no
+2011,fox,fox 11\July 11\070911\FOX 070911 0700AM ET Evening News.txt,yes
+2011,fox,fox 11\July 11\071211\FOX 071211 0700PM CT Breaking News.txt,no
+2011,fox,fox 11\July 11\071211\FOX 071211 0730AM MT Evening News.txt,no
+2011,fox,fox 11\July 11\071211\FOX 071211 0730PM PT World Report.txt,no
+2011,fox,fox 11\July 11\071411\FOX 071411 0100AM MT Morning News.txt,yes
+2011,fox,fox 11\July 11\071411\FOX 071411 0400PM CT Morning News.txt,yes
+2011,fox,fox 11\July 11\071411\FOX 071411 0430AM PT Morning News.txt,yes
+2011,fox,fox 11\July 11\071411\FOX 071411 1230PM MT Evening News.txt,no
+2011,fox,fox 11\July 11\072111\FOX 072111 1000AM PT Breaking News.txt,yes
+2011,fox,fox 11\July 11\072411\FOX 072411 0430AM ET World Report.txt,yes
+2011,fox,fox 11\July 11\072411\FOX 072411 1100AM ET Morning News.txt,yes
+2011,fox,fox 11\November 11\110411\FOX 110411 0500PM ET Evening News.txt,no
+2011,fox,fox 11\November 11\110411\FOX 110411 0900AM CT World Report.txt,no
+2011,fox,fox 11\November 11\110411\FOX 110411 0930PM PT Newsroom.txt,yes
+2011,fox,fox 11\November 11\110611\FOX 110611 0400PM MT Morning News.txt,yes
+2011,fox,fox 11\November 11\110611\FOX 110611 0700AM ET Morning News.txt,yes
+2011,fox,fox 11\November 11\110611\FOX 110611 0930PM MT Evening News.txt,yes
+2011,fox,fox 11\November 11\110611\FOX 110611 1130PM PT Breaking News.txt,yes
+2011,fox,fox 11\November 11\110911\FOX 110911 0900PM MT World Report.txt,yes
+2011,fox,fox 11\November 11\110911\FOX 110911 1000AM MT Newsroom.txt,yes
+2011,fox,fox 11\November 11\110911\FOX 110911 1100AM ET Evening News.txt,yes
+2011,fox,fox 11\November 11\110911\FOX 110911 1100PM CT Morning News.txt,no
+2011,fox,fox 11\November 11\111011\FOX 111011 0130PM PT Morning News.txt,no
+2011,fox,fox 11\November 11\111011\FOX 111011 0800PM MT Morning News.txt,yes
+2011,fox,fox 11\November 11\111011\FOX 111011 0900AM ET Breaking News.txt,yes
+2011,fox,fox 11\November 11\111011\FOX 111011 1000AM MT Newsroom.txt,no
+2011,fox,fox 11\November 11\111011\FOX 111011 1200PM ET Evening News.txt,yes
+2011,fox,fox 11\November 11\111311\FOX 111311 0900AM PT Evening News.txt,no
+2011,fox,fox 11\November 11\111311\FOX 111311 1100PM ET Morning News.txt,yes
+2011,fox,fox 11\November 11\111311\FOX 111311 1100PM ET World Report.txt,no
+2011,fox,fox 11\November 11\111511\FOX 111511 0100AM ET Newsroom.txt,no
+2011,fox,fox 11\November 11\111511\FOX 111511 0830PM MT World Report.txt,yes
+2011,fox,fox 11\November 11\111511\FOX 111511 1200AM CT Morning News.txt,no
+2011,fox,fox 11\November 11\111611\FOX 111611 0400AM MT Morning News.txt,yes
+2011,fox,fox 11\November 11\112211\FOX 112211 0730PM ET Morning News.txt,yes
+2011,fox,fox 11\November 11\112211\FOX 112211 1000AM PT Evening News.txt,no
+2011,fox,fox 11\November 11\112211\FOX 112211 1130AM PT Newsroom.txt,yes
+2011,fox,fox 11\November 11\112211\FOX 112211 1200PM CT Breaking News.txt,no
+2011,fox,fox 11\November 11\112611\FOX 112611 0230PM MT Evening News.txt,yes
+2011,fox,fox 11\November 11\112611\FOX 112611 0830AM CT Breaking News.txt,no
+2011,fox,fox 11\November 11\112611\FOX 112611 0930PM CT Morning News.txt,no
+2011,fox,fox 11\November 11\112611\FOX 112611 1200AM PT Evening News.txt,yes
+2011,fox,fox 11\October 11\100111\FOX 100111 0700AM CT Breaking News.txt,yes
+2011,fox,fox 11\October 11\100111\FOX 100111 0900AM PT Morning News.txt,yes
+2011,fox,fox 11\October 11\100511\FOX 100511 0100PM ET Breaking News.txt,no
+2011,fox,fox 11\October 11\100511\FOX 100511 0230AM MT Evening News.txt,no
+2011,fox,fox 11\October 11\101211\FOX 101211 0100PM MT Evening News.txt,yes
+2011,fox,fox 11\October 11\101211\FOX 101211 0330AM CT Breaking News.txt,yes
+2011,fox,fox 11\October 11\101211\FOX 101211 0630PM MT Breaking News.txt,yes
+2011,fox,fox 11\October 11\101211\FOX 101211 0900AM MT Evening News.txt,no
+2011,fox,fox 11\October 11\101211\FOX 101211 1100PM CT World Report.txt,yes
+2011,fox,fox 11\October 11\101511\FOX 101511 0100AM PT Evening News.txt,yes
+2011,fox,fox 11\October 11\101511\FOX 101511 0130PM CT Breaking News.txt,yes
+2011,fox,fox 11\October 11\101511\FOX 101511 0130PM MT World Report.txt,no
+2011,fox,fox 11\October 11\101511\FOX 101511 0700PM PT Newsroom.txt,no
+2011,fox,fox 11\October 11\101511\FOX 101511 1000AM PT Evening News.txt,no
+2011,fox,fox 11\October 11\101711\FOX 101711 0430AM MT World Report.txt,yes
+2011,fox,fox 11\October 11\101711\FOX 101711 0430PM MT World Report.txt,no
+2011,fox,fox 11\October 11\101711\FOX 101711 0830PM CT Newsroom.txt,yes
+2011,fox,fox 11\October 11\102311\FOX 102311 0200PM CT Newsroom.txt,yes
+2011,fox,fox 11\October 11\102311\FOX 102311 0230AM ET Morning News.txt,yes
+2011,fox,fox 11\October 11\102411\FOX 102411 0500PM CT Morning News.txt,yes
+2011,fox,fox 11\September 11\090311\FOX 090311 0100AM ET World Report.txt,yes
+2011,fox,fox 11\September 11\090811\FOX 090811 1200PM MT Evening News.txt,no
+2011,fox,fox 11\September 11\091611\FOX 091611 0200AM PT Breaking News.txt,yes
+2011,fox,fox 11\September 11\091611\FOX 091611 0700AM PT World Report.txt,no
+2011,fox,fox 11\September 11\091611\FOX 091611 1030PM ET Morning News.txt,yes
+2011,fox,fox 11\September 11\091811\FOX 091811 0130PM PT Breaking News.txt,no
+2011,fox,fox 11\September 11\091811\FOX 091811 0930PM PT World Report.txt,yes
+2011,fox,fox 11\September 11\091811\FOX 091811 1130AM MT Evening News.txt,yes
+2008,msnbc,msnbc 08\August 08\081808\MSNBC 081808 0330PM MT Morning News.txt,no
+2008,msnbc,msnbc 08\August 08\082208\MSNBC 082208 0130PM ET Evening News.txt,no
+2008,msnbc,msnbc 08\August 08\082208\MSNBC 082208 0200PM CT Evening News.txt,no
+2008,msnbc,msnbc 08\August 08\082208\MSNBC 082208 0300AM ET Evening News.txt,yes
+2008,msnbc,msnbc 08\August 08\082408\MSNBC 082408 0100AM CT World Report.txt,yes
+2008,msnbc,msnbc 08\August 08\082408\MSNBC 082408 0300AM ET Evening News.txt,yes
+2008,msnbc,msnbc 08\August 08\082408\MSNBC 082408 0530AM PT Evening News.txt,yes
+2008,msnbc,msnbc 08\August 08\082508\MSNBC 082508 1000AM ET Breaking News.txt,yes
+2008,msnbc,msnbc 08\October 08\100408\MSNBC 100408 0300AM ET Newsroom.txt,no
+2008,msnbc,msnbc 08\October 08\100408\MSNBC 100408 0700AM CT Evening News.txt,yes
+2008,msnbc,msnbc 08\October 08\100408\MSNBC 100408 0730PM CT Newsroom.txt,yes
+2008,msnbc,msnbc 08\October 08\100408\MSNBC 100408 0830AM ET World Report.txt,yes
+2008,msnbc,msnbc 08\October 08\100508\MSNBC 100508 0130PM ET Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\100508\MSNBC 100508 0230AM MT World Report.txt,yes
+2008,msnbc,msnbc 08\October 08\100508\MSNBC 100508 0930AM ET Evening News.txt,yes
+2008,msnbc,msnbc 08\October 08\100508\MSNBC 100508 1130PM PT Breaking News.txt,yes
+2008,msnbc,msnbc 08\October 08\100608\MSNBC 100608 0100AM MT Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\100608\MSNBC 100608 1000AM MT World Report.txt,yes
+2008,msnbc,msnbc 08\October 08\100808\MSNBC 100808 1230PM MT Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\101308\MSNBC 101308 0400AM ET World Report.txt,yes
+2008,msnbc,msnbc 08\October 08\101308\MSNBC 101308 0630AM MT Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\101308\MSNBC 101308 1100PM CT Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\101608\MSNBC 101608 0200AM ET Newsroom.txt,yes
+2008,msnbc,msnbc 08\October 08\101608\MSNBC 101608 0330PM ET Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\101608\MSNBC 101608 0730AM PT Breaking News.txt,no
+2008,msnbc,msnbc 08\October 08\101608\MSNBC 101608 0930AM CT Breaking News.txt,yes
+2008,msnbc,msnbc 08\October 08\101708\MSNBC 101708 0200AM ET Breaking News.txt,yes
+2008,msnbc,msnbc 08\October 08\101708\MSNBC 101708 0400AM CT Evening News.txt,no
+2008,msnbc,msnbc 08\October 08\101708\MSNBC 101708 1100PM PT Evening News.txt,no
+2008,msnbc,msnbc 08\October 08\101908\MSNBC 101908 0230PM MT Evening News.txt,yes
+2008,msnbc,msnbc 08\October 08\101908\MSNBC 101908 0730AM ET Morning News.txt,yes
+2008,msnbc,msnbc 08\October 08\101908\MSNBC 101908 1000AM MT Evening News.txt,no
+2008,msnbc,msnbc 08\October 08\101908\MSNBC 101908 1230AM ET Morning News.txt,no
+2008,msnbc,msnbc 08\October 08\102508\MSNBC 102508 0130AM MT Breaking News.txt,yes
+2008,msnbc,msnbc 08\October 08\102508\MSNBC 102508 0430AM ET Newsroom.txt,no
+2008,msnbc,msnbc 08\October 08\102508\MSNBC 102508 0530PM MT Breaking News.txt,yes
+2008,msnbc,msnbc 08\October 08\102508\MSNBC 102508 1130PM PT Newsroom.txt,yes
+2008,msnbc,msnbc 08\October 08\102508\MSNBC 102508 1200AM MT World Report.txt,yes
+2008,msnbc,msnbc 08\September 08\090108\MSNBC 090108 0130AM CT Breaking News.txt,yes
+2008,msnbc,msnbc 08\September 08\090108\MSNBC 090108 0200PM ET Evening News.txt,yes
+2008,msnbc,msnbc 08\September 08\090108\MSNBC 090108 0300PM ET Newsroom.txt,yes
+2008,msnbc,msnbc 08\September 08\090108\MSNBC 090108 0500AM MT Newsroom.txt,yes
+2008,msnbc,msnbc 08\September 08\090108\MSNBC 090108 1200PM CT Morning News.txt,yes
+2008,msnbc,msnbc 08\September 08\090308\MSNBC 090308 0500AM PT Breaking News.txt,yes
+2008,msnbc,msnbc 08\September 08\090308\MSNBC 090308 0600AM MT Newsroom.txt,no
+2008,msnbc,msnbc 08\September 08\090308\MSNBC 090308 1000AM CT Evening News.txt,no
+2008,msnbc,msnbc 08\September 08\090308\MSNBC 090308 1230AM MT Morning News.txt,no
+2008,msnbc,msnbc 08\September 08\090608\MSNBC 090608 0300PM PT Evening News.txt,no
+2008,msnbc,msnbc 08\September 08\090608\MSNBC 090608 0700PM ET Morning News.txt,yes
+2008,msnbc,msnbc 08\September 08\090608\MSNBC 090608 1230AM ET Newsroom.txt,yes
+2008,msnbc,msnbc 08\September 08\091108\MSNBC 091108 0130PM PT Newsroom.txt,yes
+2008,msnbc,msnbc 08\September 08\091108\MSNBC 091108 1030AM MT Breaking News.txt,no
+2008,msnbc,msnbc 08\September 08\091508\MSNBC 091508 0600AM MT World Report.txt,yes
+2008,msnbc,msnbc 08\September 08\091508\MSNBC 091508 0730AM MT Morning News.txt,yes
+2008,msnbc,msnbc 08\September 08\091508\MSNBC 091508 1130PM ET Evening News.txt,no
+2008,msnbc,msnbc 08\September 08\091608\MSNBC 091608 0330PM ET Newsroom.txt,no
+2008,msnbc,msnbc 08\September 08\091608\MSNBC 091608 0600PM PT Morning News.txt,no
+2008,msnbc,msnbc 08\September 08\091608\MSNBC 091608 0700AM MT Newsroom.txt,no
+2008,msnbc,msnbc 08\September 08\091608\MSNBC 091608 0930AM CT Evening News.txt,no
+2008,msnbc,msnbc 08\September 08\091908\MSNBC 091908 0330PM CT Breaking News.txt,yes
+2008,msnbc,msnbc 08\September 08\091908\MSNBC 091908 0630AM MT World Report.txt,yes
+2008,msnbc,msnbc 08\September 08\091908\MSNBC 091908 1230AM CT Evening News.txt,yes
+2008,msnbc,msnbc 08\September 08\092208\MSNBC 092208 0100AM MT World Report.txt,yes
+2008,msnbc,msnbc 08\September 08\092208\MSNBC 092208 0430PM MT Morning News.txt,yes
+2008,msnbc,msnbc 08\September 08\092208\MSNBC 092208 0730AM PT Morning News.txt,no
+2008,msnbc,msnbc 08\September 08\092608\MSNBC 092608 0230AM ET World Report.txt,yes
+2008,msnbc,msnbc 08\September 08\092608\MSNBC 092608 0600PM ET Breaking News.txt,yes
+2008,msnbc,msnbc 08\September 08\092608\MSNBC 092608 0600PM ET Newsroom.txt,yes
+2008,msnbc,msnbc 08\September 08\092608\MSNBC 092608 1000AM MT Morning News.txt,yes
+2008,msnbc,msnbc 08\September 08\092708\MSNBC 092708 0530AM CT Breaking News.txt,no
+2008,msnbc,msnbc 08\September 08\092708\MSNBC 092708 1100PM CT Newsroom.txt,no
+2009,msnbc,msnbc 09\August 09\080509\MSNBC 080509 0400AM CT Morning News.txt,yes
+2009,msnbc,msnbc 09\August 09\080509\MSNBC 080509 0400AM CT Newsroom.txt,yes
+2009,msnbc,msnbc 09\August 09\080509\MSNBC 080509 0630AM ET Morning News.txt,no
+2009,msnbc,msnbc 09\August 09\080509\MSNBC 080509 0730PM ET Breaking News.txt,no
+2009,msnbc,msnbc 09\August 09\080709\MSNBC 080709 0100PM CT Morning News.txt,yes
+2009,msnbc,msnbc 09\August 09\080709\MSNBC 080709 0800PM PT Evening News.txt,yes
+2009,msnbc,msnbc 09\August 09\081109\MSNBC 081109 0600PM MT World Report.txt,yes
+2009,msnbc,msnbc 09\August 09\081109\MSNBC 081109 0930PM MT World Report.txt,yes
+2009,msnbc,msnbc 09\August 09\081109\MSNBC 081109 1000AM MT Newsroom.txt,yes
+2009,msnbc,msnbc 09\August 09\081109\MSNBC 081109 1030AM CT Newsroom.txt,yes
+2009,msnbc,msnbc 09\August 09\081109\MSNBC 081109 1100AM PT Newsroom.txt,yes
+2009,msnbc,msnbc 09\August 09\081709\MSNBC 081709 0100AM MT World Report.txt,no
+2009,msnbc,msnbc 09\August 09\081709\MSNBC 081709 0530AM MT Morning News.txt,yes
+2009,msnbc,msnbc 09\August 09\081709\MSNBC 081709 1030AM ET Breaking News.txt,no
+2009,msnbc,msnbc 09\August 09\081709\MSNBC 081709 1100AM ET Morning News.txt,yes
+2009,msnbc,msnbc 09\August 09\081709\MSNBC 081709 1130AM ET Newsroom.txt,yes
+2009,msnbc,msnbc 09\August 09\082209\MSNBC 082209 0700AM MT Breaking News.txt,no
+2009,msnbc,msnbc 09\August 09\082209\MSNBC 082209 0800PM PT Breaking News.txt,yes
+2009,msnbc,msnbc 09\August 09\082209\MSNBC 082209 0900PM CT Breaking News.txt,no
+2009,msnbc,msnbc 09\August 09\082209\MSNBC 082209 1130AM CT Evening News.txt,yes
+2009,msnbc,msnbc 09\July 09\070209\MSNBC 070209 0200AM ET Evening News.txt,no
+2009,msnbc,msnbc 09\July 09\070209\MSNBC 070209 0330PM ET Breaking News.txt,yes
+2009,msnbc,msnbc 09\July 09\070309\MSNBC 070309 0300AM ET Newsroom.txt,no
+2009,msnbc,msnbc 09\July 09\070309\MSNBC 070309 0330PM ET World Report.txt,no
+2009,msnbc,msnbc 09\July 09\070309\MSNBC 070309 0630AM ET Breaking News.txt,no
+2009,msnbc,msnbc 09\July 09\070309\MSNBC 070309 0800AM PT Newsroom.txt,yes
+2009,msnbc,msnbc 09\July 09\070309\MSNBC 070309 0900PM CT Breaking News.txt,no
+2009,msnbc,msnbc 09\July 09\070609\MSNBC 070609 0730AM CT Evening News.txt,no
+2009,msnbc,msnbc 09\July 09\071309\MSNBC 071309 0600PM CT Evening News.txt,yes
+2009,msnbc,msnbc 09\July 09\071309\MSNBC 071309 0600PM ET Newsroom.txt,no
+2009,msnbc,msnbc 09\July 09\071409\MSNBC 071409 0330AM ET Morning News.txt,yes
+2009,msnbc,msnbc 09\July 09\071509\MSNBC 071509 0200AM ET Evening News.txt,yes
+2009,msnbc,msnbc 09\July 09\071509\MSNBC 071509 0800AM PT Evening News.txt,yes
+2009,msnbc,msnbc 09\July 09\071509\MSNBC 071509 1000AM CT Evening News.txt,no
+2009,msnbc,msnbc 09\July 09\071809\MSNBC 071809 0330PM ET Newsroom.txt,no
+2009,msnbc,msnbc 09\July 09\071809\MSNBC 071809 0600AM ET World Report.txt,yes
+2009,msnbc,msnbc 09\July 09\071809\MSNBC 071809 0730AM MT World Report.txt,yes
+2009,msnbc,msnbc 09\July 09\072609\MSNBC 072609 0230PM PT Newsroom.txt,yes
+2009,msnbc,msnbc 09\July 09\072609\MSNBC 072609 0430PM CT Newsroom.txt,no
+2009,msnbc,msnbc 09\July 09\072609\MSNBC 072609 0930AM PT World Report.txt,no
+2009,msnbc,msnbc 09\July 09\072609\MSNBC 072609 1200AM PT Morning News.txt,yes
+2009,msnbc,msnbc 09\November 09\110109\MSNBC 110109 0130PM PT Newsroom.txt,yes
+2009,msnbc,msnbc 09\November 09\110109\MSNBC 110109 0630AM CT Evening News.txt,no
+2009,msnbc,msnbc 09\November 09\110109\MSNBC 110109 0930AM ET Evening News.txt,no
+2009,msnbc,msnbc 09\November 09\110109\MSNBC 110109 1030PM MT Newsroom.txt,yes
+2009,msnbc,msnbc 09\November 09\110109\MSNBC 110109 1230PM PT Breaking News.txt,yes
+2009,msnbc,msnbc 09\November 09\110209\MSNBC 110209 0330AM ET Newsroom.txt,no
+2009,msnbc,msnbc 09\November 09\110209\MSNBC 110209 0600AM ET Newsroom.txt,yes
+2009,msnbc,msnbc 09\November 09\110209\MSNBC 110209 0930AM ET Breaking News.txt,no
+2009,msnbc,msnbc 09\November 09\110209\MSNBC 110209 1030PM PT Breaking News.txt,no
+2009,msnbc,msnbc 09\November 09\110209\MSNBC 110209 1230PM PT Newsroom.txt,yes
+2009,msnbc,msnbc 09\November 09\110809\MSNBC 110809 0500PM PT Morning News.txt,yes
+2009,msnbc,msnbc 09\November 09\110809\MSNBC 110809 1200AM MT World Report.txt,no
+2009,msnbc,msnbc 09\November 09\110909\MSNBC 110909 0800PM MT Morning News.txt,yes
+2009,msnbc,msnbc 09\November 09\110909\MSNBC 110909 0900PM CT Evening News.txt,yes
+2009,msnbc,msnbc 09\November 09\111109\MSNBC 111109 1000AM MT Breaking News.txt,yes
+2009,msnbc,msnbc 09\November 09\111709\MSNBC 111709 0200AM ET Morning News.txt,yes
+2009,msnbc,msnbc 09\November 09\111709\MSNBC 111709 0430PM ET Newsroom.txt,no
+2009,msnbc,msnbc 09\November 09\111709\MSNBC 111709 0630AM PT Morning News.txt,yes
+2009,msnbc,msnbc 09\November 09\111709\MSNBC 111709 1030AM MT Breaking News.txt,yes
+2009,msnbc,msnbc 09\November 09\111709\MSNBC 111709 1100PM CT Breaking News.txt,no
+2009,msnbc,msnbc 09\November 09\112409\MSNBC 112409 0430PM ET Morning News.txt,yes
+2009,msnbc,msnbc 09\November 09\112409\MSNBC 112409 0700AM PT Morning News.txt,no
+2009,msnbc,msnbc 09\November 09\112409\MSNBC 112409 1130AM PT Breaking News.txt,no
+2009,msnbc,msnbc 09\November 09\112709\MSNBC 112709 0300AM MT World Report.txt,yes
+2009,msnbc,msnbc 09\November 09\112709\MSNBC 112709 0700AM MT Breaking News.txt,yes
+2009,msnbc,msnbc 09\October 09\100509\MSNBC 100509 0330PM CT World Report.txt,no
+2009,msnbc,msnbc 09\October 09\100509\MSNBC 100509 0630AM MT World Report.txt,no
+2009,msnbc,msnbc 09\October 09\100609\MSNBC 100609 0200AM MT Newsroom.txt,yes
+2009,msnbc,msnbc 09\October 09\100609\MSNBC 100609 0630PM MT Breaking News.txt,no
+2009,msnbc,msnbc 09\October 09\100609\MSNBC 100609 0700PM PT World Report.txt,yes
+2009,msnbc,msnbc 09\October 09\100609\MSNBC 100609 1230AM ET Breaking News.txt,yes
+2009,msnbc,msnbc 09\October 09\101009\MSNBC 101009 0830AM CT Morning News.txt,no
+2009,msnbc,msnbc 09\October 09\101009\MSNBC 101009 0930AM PT Newsroom.txt,yes
+2009,msnbc,msnbc 09\October 09\101009\MSNBC 101009 0930PM ET Breaking News.txt,yes
+2009,msnbc,msnbc 09\October 09\101209\MSNBC 101209 0430PM MT Evening News.txt,no
+2009,msnbc,msnbc 09\October 09\101209\MSNBC 101209 0600PM PT Newsroom.txt,no
+2009,msnbc,msnbc 09\October 09\101209\MSNBC 101209 1000AM MT Evening News.txt,yes
+2009,msnbc,msnbc 09\October 09\101209\MSNBC 101209 1130AM CT Breaking News.txt,yes
+2009,msnbc,msnbc 09\October 09\101709\MSNBC 101709 0730AM ET Newsroom.txt,yes
+2009,msnbc,msnbc 09\October 09\101709\MSNBC 101709 1030PM ET Evening News.txt,yes
+2009,msnbc,msnbc 09\October 09\101709\MSNBC 101709 1130AM CT Evening News.txt,yes
+2009,msnbc,msnbc 09\October 09\102009\MSNBC 102009 0600AM CT World Report.txt,yes
+2009,msnbc,msnbc 09\October 09\102009\MSNBC 102009 0730AM MT Newsroom.txt,yes
+2009,msnbc,msnbc 09\October 09\102009\MSNBC 102009 1200PM PT Newsroom.txt,no
+2009,msnbc,msnbc 09\October 09\102709\MSNBC 102709 0630AM ET Morning News.txt,yes
+2009,msnbc,msnbc 09\October 09\102709\MSNBC 102709 0630PM MT Newsroom.txt,no
+2009,msnbc,msnbc 09\September 09\090309\MSNBC 090309 0330AM ET Evening News.txt,yes
+2009,msnbc,msnbc 09\September 09\090309\MSNBC 090309 0700PM MT Evening News.txt,no
+2009,msnbc,msnbc 09\September 09\090309\MSNBC 090309 1200PM MT World Report.txt,yes
+2009,msnbc,msnbc 09\September 09\090509\MSNBC 090509 0330AM CT Evening News.txt,yes
+2009,msnbc,msnbc 09\September 09\090609\MSNBC 090609 0730AM MT Morning News.txt,yes
+2009,msnbc,msnbc 09\September 09\090609\MSNBC 090609 0800AM CT Breaking News.txt,no
+2009,msnbc,msnbc 09\September 09\090709\MSNBC 090709 0130AM PT Breaking News.txt,yes
+2009,msnbc,msnbc 09\September 09\090709\MSNBC 090709 1230AM PT Evening News.txt,no
+2009,msnbc,msnbc 09\September 09\090909\MSNBC 090909 0730AM MT World Report.txt,yes
+2009,msnbc,msnbc 09\September 09\090909\MSNBC 090909 0800AM CT Breaking News.txt,no
+2009,msnbc,msnbc 09\September 09\090909\MSNBC 090909 1130PM CT Evening News.txt,no
+2009,msnbc,msnbc 09\September 09\091309\MSNBC 091309 0200PM MT Morning News.txt,yes
+2009,msnbc,msnbc 09\September 09\091309\MSNBC 091309 0730AM CT World Report.txt,no
+2009,msnbc,msnbc 09\September 09\091309\MSNBC 091309 0730PM CT Newsroom.txt,yes
+2009,msnbc,msnbc 09\September 09\091309\MSNBC 091309 1100AM MT World Report.txt,yes
+2009,msnbc,msnbc 09\September 09\091309\MSNBC 091309 1200AM CT Newsroom.txt,no
+2009,msnbc,msnbc 09\September 09\091709\MSNBC 091709 0200PM MT Breaking News.txt,no
+2009,msnbc,msnbc 09\September 09\091709\MSNBC 091709 0900AM PT World Report.txt,no
+2009,msnbc,msnbc 09\September 09\091709\MSNBC 091709 0900PM PT Breaking News.txt,yes
+2009,msnbc,msnbc 09\September 09\091709\MSNBC 091709 0930AM MT Evening News.txt,yes
+2009,msnbc,msnbc 09\September 09\091709\MSNBC 091709 1030PM CT Newsroom.txt,no
+2009,msnbc,msnbc 09\September 09\092209\MSNBC 092209 1130AM PT Morning News.txt,no
+2011,msnbc,msnbc 11\August 11\080211\MSNBC 080211 0300PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\August 11\080211\MSNBC 080211 0700AM MT Newsroom.txt,yes
+2011,msnbc,msnbc 11\August 11\080211\MSNBC 080211 0900AM CT World Report.txt,yes
+2011,msnbc,msnbc 11\August 11\080211\MSNBC 080211 1000PM CT Newsroom.txt,no
+2011,msnbc,msnbc 11\August 11\081111\MSNBC 081111 0400PM CT World Report.txt,yes
+2011,msnbc,msnbc 11\August 11\081111\MSNBC 081111 0430AM MT Morning News.txt,no
+2011,msnbc,msnbc 11\August 11\081111\MSNBC 081111 0600PM ET Evening News.txt,yes
+2011,msnbc,msnbc 11\August 11\081611\MSNBC 081611 0630AM ET Morning News.txt,yes
+2011,msnbc,msnbc 11\August 11\081711\MSNBC 081711 0500PM ET Breaking News.txt,yes
+2011,msnbc,msnbc 11\August 11\081711\MSNBC 081711 0630AM CT Breaking News.txt,yes
+2011,msnbc,msnbc 11\August 11\081811\MSNBC 081811 0130PM CT World Report.txt,yes
+2011,msnbc,msnbc 11\August 11\081811\MSNBC 081811 0130PM ET Newsroom.txt,yes
+2011,msnbc,msnbc 11\August 11\081811\MSNBC 081811 0330AM ET Evening News.txt,yes
+2011,msnbc,msnbc 11\August 11\081811\MSNBC 081811 0630PM ET Morning News.txt,yes
+2011,msnbc,msnbc 11\August 11\081811\MSNBC 081811 1000PM PT Breaking News.txt,yes
+2011,msnbc,msnbc 11\August 11\082111\MSNBC 082111 1000AM ET World Report.txt,yes
+2011,msnbc,msnbc 11\August 11\082111\MSNBC 082111 1100AM CT World Report.txt,no
+2011,msnbc,msnbc 11\August 11\082211\MSNBC 082211 0230PM MT World Report.txt,yes
+2011,msnbc,msnbc 11\August 11\082311\MSNBC 082311 1000AM ET World Report.txt,yes
+2011,msnbc,msnbc 11\August 11\082811\MSNBC 082811 0430PM MT Evening News.txt,yes
+2011,msnbc,msnbc 11\August 11\082811\MSNBC 082811 1030AM MT Breaking News.txt,no
+2011,msnbc,msnbc 11\August 11\082811\MSNBC 082811 1100PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\August 11\082811\MSNBC 082811 1200AM ET Breaking News.txt,yes
+2011,msnbc,msnbc 11\July 11\071111\MSNBC 071111 0230PM CT Evening News.txt,no
+2011,msnbc,msnbc 11\July 11\071111\MSNBC 071111 1130PM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\July 11\071111\MSNBC 071111 1230PM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\July 11\071311\MSNBC 071311 0330AM PT World Report.txt,no
+2011,msnbc,msnbc 11\July 11\071311\MSNBC 071311 0700PM CT Evening News.txt,yes
+2011,msnbc,msnbc 11\July 11\071311\MSNBC 071311 0900AM MT World Report.txt,yes
+2011,msnbc,msnbc 11\July 11\071311\MSNBC 071311 0930PM CT World Report.txt,no
+2011,msnbc,msnbc 11\July 11\071511\MSNBC 071511 0400AM CT Breaking News.txt,no
+2011,msnbc,msnbc 11\July 11\071511\MSNBC 071511 0530PM CT World Report.txt,yes
+2011,msnbc,msnbc 11\July 11\071511\MSNBC 071511 0530PM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\July 11\071511\MSNBC 071511 1100PM PT World Report.txt,yes
+2011,msnbc,msnbc 11\July 11\072011\MSNBC 072011 0400PM MT Breaking News.txt,no
+2011,msnbc,msnbc 11\July 11\072011\MSNBC 072011 0900PM MT World Report.txt,yes
+2011,msnbc,msnbc 11\July 11\072111\MSNBC 072111 0600AM CT Evening News.txt,yes
+2011,msnbc,msnbc 11\July 11\072111\MSNBC 072111 0900AM CT Evening News.txt,yes
+2011,msnbc,msnbc 11\July 11\072111\MSNBC 072111 0900PM CT Evening News.txt,yes
+2011,msnbc,msnbc 11\July 11\072211\MSNBC 072211 0200PM MT Breaking News.txt,yes
+2011,msnbc,msnbc 11\July 11\072211\MSNBC 072211 1100PM PT Evening News.txt,no
+2011,msnbc,msnbc 11\July 11\072211\MSNBC 072211 1200PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\July 11\072211\MSNBC 072211 1230AM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\July 11\072211\MSNBC 072211 1230PM ET Morning News.txt,yes
+2011,msnbc,msnbc 11\July 11\072611\MSNBC 072611 0330PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\July 11\072611\MSNBC 072611 0930PM ET Morning News.txt,no
+2011,msnbc,msnbc 11\July 11\072611\MSNBC 072611 1130AM MT Breaking News.txt,yes
+2011,msnbc,msnbc 11\July 11\072711\MSNBC 072711 0200AM ET Breaking News.txt,yes
+2011,msnbc,msnbc 11\July 11\072711\MSNBC 072711 0330PM MT Breaking News.txt,yes
+2011,msnbc,msnbc 11\July 11\072711\MSNBC 072711 0600AM CT Newsroom.txt,no
+2011,msnbc,msnbc 11\July 11\072811\MSNBC 072811 0830AM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\July 11\072811\MSNBC 072811 1000AM PT World Report.txt,yes
+2011,msnbc,msnbc 11\November 11\110811\MSNBC 110811 0830AM CT Newsroom.txt,yes
+2011,msnbc,msnbc 11\November 11\110811\MSNBC 110811 1000AM MT World Report.txt,yes
+2011,msnbc,msnbc 11\November 11\111011\MSNBC 111011 0430AM PT World Report.txt,yes
+2011,msnbc,msnbc 11\November 11\111011\MSNBC 111011 0600PM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\November 11\111011\MSNBC 111011 1100AM ET Breaking News.txt,yes
+2011,msnbc,msnbc 11\November 11\111411\MSNBC 111411 0230PM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\November 11\111411\MSNBC 111411 0230PM PT World Report.txt,yes
+2011,msnbc,msnbc 11\November 11\111411\MSNBC 111411 0500AM ET World Report.txt,yes
+2011,msnbc,msnbc 11\November 11\111411\MSNBC 111411 0500AM MT Breaking News.txt,yes
+2011,msnbc,msnbc 11\November 11\111411\MSNBC 111411 1100PM CT Evening News.txt,no
+2011,msnbc,msnbc 11\November 11\112211\MSNBC 112211 0330PM CT Breaking News.txt,yes
+2011,msnbc,msnbc 11\November 11\112211\MSNBC 112211 0730AM MT Evening News.txt,no
+2011,msnbc,msnbc 11\November 11\112211\MSNBC 112211 0800AM CT Morning News.txt,yes
+2011,msnbc,msnbc 11\November 11\112211\MSNBC 112211 0900AM ET Newsroom.txt,yes
+2011,msnbc,msnbc 11\November 11\112211\MSNBC 112211 1000AM CT Newsroom.txt,yes
+2011,msnbc,msnbc 11\November 11\112311\MSNBC 112311 0100AM CT Evening News.txt,no
+2011,msnbc,msnbc 11\November 11\112311\MSNBC 112311 0530PM MT Evening News.txt,yes
+2011,msnbc,msnbc 11\November 11\112311\MSNBC 112311 0800PM CT Breaking News.txt,no
+2011,msnbc,msnbc 11\November 11\112411\MSNBC 112411 0100AM PT Evening News.txt,yes
+2011,msnbc,msnbc 11\November 11\112411\MSNBC 112411 0530AM MT Newsroom.txt,yes
+2011,msnbc,msnbc 11\November 11\112411\MSNBC 112411 0900AM PT World Report.txt,yes
+2011,msnbc,msnbc 11\November 11\112411\MSNBC 112411 1030PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\November 11\112511\MSNBC 112511 0630AM MT World Report.txt,no
+2011,msnbc,msnbc 11\November 11\112511\MSNBC 112511 0730AM ET Morning News.txt,yes
+2011,msnbc,msnbc 11\October 11\100311\MSNBC 100311 0200AM ET Breaking News.txt,yes
+2011,msnbc,msnbc 11\October 11\100311\MSNBC 100311 0200AM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\October 11\100311\MSNBC 100311 0230PM ET Evening News.txt,no
+2011,msnbc,msnbc 11\October 11\100311\MSNBC 100311 0500AM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\October 11\100311\MSNBC 100311 1000PM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\October 11\101611\MSNBC 101611 0430PM PT Morning News.txt,no
+2011,msnbc,msnbc 11\October 11\101611\MSNBC 101611 0630AM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\October 11\101611\MSNBC 101611 0900PM CT World Report.txt,yes
+2011,msnbc,msnbc 11\October 11\101611\MSNBC 101611 1130PM MT Evening News.txt,no
+2011,msnbc,msnbc 11\October 11\102611\MSNBC 102611 0230PM CT Morning News.txt,no
+2011,msnbc,msnbc 11\October 11\102611\MSNBC 102611 0530PM ET Evening News.txt,no
+2011,msnbc,msnbc 11\October 11\102611\MSNBC 102611 0700PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\October 11\102611\MSNBC 102611 1030AM MT Newsroom.txt,yes
+2011,msnbc,msnbc 11\October 11\102811\MSNBC 102811 0300AM ET Newsroom.txt,yes
+2011,msnbc,msnbc 11\October 11\102811\MSNBC 102811 0330AM PT World Report.txt,no
+2011,msnbc,msnbc 11\September 11\090311\MSNBC 090311 0230PM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\090311\MSNBC 090311 0630PM ET Breaking News.txt,yes
+2011,msnbc,msnbc 11\September 11\090311\MSNBC 090311 1200PM ET Evening News.txt,yes
+2011,msnbc,msnbc 11\September 11\090311\MSNBC 090311 1230PM PT Breaking News.txt,yes
+2011,msnbc,msnbc 11\September 11\090611\MSNBC 090611 0230PM CT Evening News.txt,no
+2011,msnbc,msnbc 11\September 11\090611\MSNBC 090611 0300AM ET Morning News.txt,no
+2011,msnbc,msnbc 11\September 11\090611\MSNBC 090611 0530AM MT Newsroom.txt,yes
+2011,msnbc,msnbc 11\September 11\090611\MSNBC 090611 0630PM PT Breaking News.txt,no
+2011,msnbc,msnbc 11\September 11\090711\MSNBC 090711 0330AM CT Newsroom.txt,yes
+2011,msnbc,msnbc 11\September 11\090711\MSNBC 090711 0430PM CT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\090711\MSNBC 090711 0700PM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\090711\MSNBC 090711 1030AM MT Morning News.txt,no
+2011,msnbc,msnbc 11\September 11\091011\MSNBC 091011 0430AM PT Breaking News.txt,no
+2011,msnbc,msnbc 11\September 11\091011\MSNBC 091011 0800PM ET World Report.txt,yes
+2011,msnbc,msnbc 11\September 11\091011\MSNBC 091011 1000PM PT Evening News.txt,yes
+2011,msnbc,msnbc 11\September 11\091311\MSNBC 091311 0730PM PT Newsroom.txt,yes
+2011,msnbc,msnbc 11\September 11\091311\MSNBC 091311 0830PM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\091611\MSNBC 091611 0730AM CT Evening News.txt,no
+2011,msnbc,msnbc 11\September 11\091611\MSNBC 091611 0730AM PT Evening News.txt,yes
+2011,msnbc,msnbc 11\September 11\091611\MSNBC 091611 1000AM PT World Report.txt,yes
+2011,msnbc,msnbc 11\September 11\091711\MSNBC 091711 0230AM ET Evening News.txt,no
+2011,msnbc,msnbc 11\September 11\091811\MSNBC 091811 0500PM PT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\091811\MSNBC 091811 0600AM CT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\091811\MSNBC 091811 0900AM MT Morning News.txt,yes
+2011,msnbc,msnbc 11\September 11\091811\MSNBC 091811 1100AM MT Evening News.txt,no
+2011,msnbc,msnbc 11\September 11\092011\MSNBC 092011 0330AM MT World Report.txt,yes
+2011,msnbc,msnbc 11\September 11\092011\MSNBC 092011 0730AM CT Newsroom.txt,no
+2011,msnbc,msnbc 11\September 11\092011\MSNBC 092011 1200AM MT Breaking News.txt,yes
+2012,msnbc,msnbc 12\November 12\110312\MSNBC 110312 0600AM ET World Report.txt,yes
+2012,msnbc,msnbc 12\November 12\110312\MSNBC 110312 0900PM MT Evening News.txt,yes
+2012,msnbc,msnbc 12\November 12\110612\MSNBC 110612 0200PM PT Newsroom.txt,yes
+2012,msnbc,msnbc 12\November 12\111112\MSNBC 111112 0200AM PT Evening News.txt,yes
+2012,msnbc,msnbc 12\November 12\111112\MSNBC 111112 1230PM MT Newsroom.txt,yes
+2012,msnbc,msnbc 12\November 12\111312\MSNBC 111312 0230AM ET Evening News.txt,no
+2012,msnbc,msnbc 12\November 12\111312\MSNBC 111312 0530PM MT Newsroom.txt,yes
+2012,msnbc,msnbc 12\November 12\111312\MSNBC 111312 1000PM ET Newsroom.txt,yes
+2012,msnbc,msnbc 12\November 12\111312\MSNBC 111312 1030AM ET World Report.txt,yes
+2012,msnbc,msnbc 12\November 12\112412\MSNBC 112412 0200PM MT Morning News.txt,no
+2012,msnbc,msnbc 12\November 12\112412\MSNBC 112412 0830PM ET Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\100212\MSNBC 100212 0330PM ET Morning News.txt,no
+2012,msnbc,msnbc 12\October 12\100212\MSNBC 100212 0530PM CT Morning News.txt,no
+2012,msnbc,msnbc 12\October 12\100212\MSNBC 100212 1000AM MT Morning News.txt,yes
+2012,msnbc,msnbc 12\October 12\100412\MSNBC 100412 0630PM MT Morning News.txt,no
+2012,msnbc,msnbc 12\October 12\100412\MSNBC 100412 1200PM MT Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\100512\MSNBC 100512 0400PM CT Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\100812\MSNBC 100812 0330AM MT Newsroom.txt,no
+2012,msnbc,msnbc 12\October 12\100812\MSNBC 100812 1100AM CT Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\101212\MSNBC 101212 0630AM ET Morning News.txt,yes
+2012,msnbc,msnbc 12\October 12\101312\MSNBC 101312 0330PM CT Evening News.txt,yes
+2012,msnbc,msnbc 12\October 12\101312\MSNBC 101312 0500PM MT Morning News.txt,no
+2012,msnbc,msnbc 12\October 12\101312\MSNBC 101312 0530PM CT Morning News.txt,yes
+2012,msnbc,msnbc 12\October 12\101312\MSNBC 101312 0800PM PT Breaking News.txt,yes
+2012,msnbc,msnbc 12\October 12\101312\MSNBC 101312 0930AM PT Morning News.txt,yes
+2012,msnbc,msnbc 12\October 12\102012\MSNBC 102012 0230AM PT Breaking News.txt,yes
+2012,msnbc,msnbc 12\October 12\102012\MSNBC 102012 0830AM PT Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\102012\MSNBC 102012 1230PM PT World Report.txt,no
+2012,msnbc,msnbc 12\October 12\102312\MSNBC 102312 0300AM CT Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\102312\MSNBC 102312 0630AM MT Newsroom.txt,yes
+2012,msnbc,msnbc 12\October 12\102312\MSNBC 102312 0900AM PT Evening News.txt,yes
+2012,msnbc,msnbc 12\October 12\102312\MSNBC 102312 1030AM PT Newsroom.txt,no
+2012,msnbc,msnbc 12\October 12\102712\MSNBC 102712 0800PM CT Breaking News.txt,yes
+2012,msnbc,msnbc 12\October 12\102712\MSNBC 102712 1200AM PT Morning News.txt,yes
+2012,msnbc,msnbc 12\September 12\090112\MSNBC 090112 0300AM MT Newsroom.txt,no
+2012,msnbc,msnbc 12\September 12\090112\MSNBC 090112 0500AM ET Evening News.txt,no
+2012,msnbc,msnbc 12\September 12\090112\MSNBC 090112 0630AM ET Newsroom.txt,no
+2012,msnbc,msnbc 12\September 12\090112\MSNBC 090112 1030AM PT Breaking News.txt,yes
+2012,msnbc,msnbc 12\September 12\091312\MSNBC 091312 0400PM ET World Report.txt,yes
+2012,msnbc,msnbc 12\September 12\091312\MSNBC 091312 0630AM CT Breaking News.txt,yes
+2012,msnbc,msnbc 12\September 12\091312\MSNBC 091312 0630AM CT Newsroom.txt,yes
+2012,msnbc,msnbc 12\September 12\091312\MSNBC 091312 1000PM ET Evening News.txt,yes
+2012,msnbc,msnbc 12\September 12\091312\MSNBC 091312 1230PM PT Breaking News.txt,yes
+2012,msnbc,msnbc 12\September 12\091412\MSNBC 091412 0400AM PT Newsroom.txt,no
+2012,msnbc,msnbc 12\September 12\091412\MSNBC 091412 0800PM ET Morning News.txt,yes
+2012,msnbc,msnbc 12\September 12\091812\MSNBC 091812 1100AM MT Newsroom.txt,no
+2012,msnbc,msnbc 12\September 12\092112\MSNBC 092112 0330PM ET World Report.txt,yes
+2012,msnbc,msnbc 12\September 12\092112\MSNBC 092112 0600AM MT World Report.txt,yes
+2012,msnbc,msnbc 12\September 12\092112\MSNBC 092112 0830PM MT Newsroom.txt,yes
+2012,msnbc,msnbc 12\September 12\092412\MSNBC 092412 0900PM MT Evening News.txt,yes
+2012,msnbc,msnbc 12\September 12\092612\MSNBC 092612 0100AM MT Breaking News.txt,no
+2012,msnbc,msnbc 12\September 12\092612\MSNBC 092612 0900AM ET World Report.txt,no
+2012,msnbc,msnbc 12\September 12\092812\MSNBC 092812 0430PM MT Morning News.txt,yes
+2012,msnbc,msnbc 12\September 12\092812\MSNBC 092812 0500PM MT World Report.txt,yes
+2008,nbc,nbc 08\July 08\070108\NBC 070108 0430PM PT Newsroom.txt,no
+2008,nbc,nbc 08\July 08\070108\NBC 070108 0630PM ET Morning News.txt,yes
+2008,nbc,nbc 08\July 08\070108\NBC 070108 1030AM ET Morning News.txt,yes
+2008,nbc,nbc 08\July 08\070108\NBC 070108 1200AM ET World Report.txt,yes
+2008,nbc,nbc 08\July 08\070908\NBC 070908 0500AM MT Morning News.txt,no
+2008,nbc,nbc 08\July 08\070908\NBC 070908 0630PM PT World Report.txt,yes
+2008,nbc,nbc 08\July 08\070908\NBC 070908 0700PM MT World Report.txt,yes
+2008,nbc,nbc 08\July 08\071208\NBC 071208 0200AM MT Newsroom.txt,yes
+2008,nbc,nbc 08\July 08\071208\NBC 071208 0300PM PT Newsroom.txt,yes
+2008,nbc,nbc 08\July 08\071208\NBC 071208 0600AM CT Evening News.txt,yes
+2008,nbc,nbc 08\July 08\071208\NBC 071208 0600AM CT World Report.txt,yes
+2008,nbc,nbc 08\July 08\071208\NBC 071208 0830AM ET Evening News.txt,yes
+2008,nbc,nbc 08\July 08\072508\NBC 072508 0930AM CT Morning News.txt,yes
+2008,nbc,nbc 08\October 08\100708\NBC 100708 0300AM PT Morning News.txt,no
+2008,nbc,nbc 08\October 08\100708\NBC 100708 0830AM ET Evening News.txt,no
+2008,nbc,nbc 08\October 08\100708\NBC 100708 0830AM MT Newsroom.txt,yes
+2008,nbc,nbc 08\October 08\100708\NBC 100708 1000PM PT Breaking News.txt,yes
+2008,nbc,nbc 08\October 08\100808\NBC 100808 0200PM CT World Report.txt,yes
+2008,nbc,nbc 08\October 08\100808\NBC 100808 0500AM MT Newsroom.txt,no
+2008,nbc,nbc 08\October 08\100808\NBC 100808 0530AM ET World Report.txt,yes
+2008,nbc,nbc 08\October 08\100808\NBC 100808 0830PM PT Morning News.txt,yes
+2008,nbc,nbc 08\October 08\100808\NBC 100808 1230PM PT Evening News.txt,yes
+2008,nbc,nbc 08\October 08\101008\NBC 101008 0300AM ET Newsroom.txt,no
+2008,nbc,nbc 08\October 08\101008\NBC 101008 0600PM PT Morning News.txt,yes
+2008,nbc,nbc 08\October 08\101008\NBC 101008 0830PM CT World Report.txt,yes
+2008,nbc,nbc 08\October 08\101108\NBC 101108 0200PM CT Newsroom.txt,no
+2008,nbc,nbc 08\October 08\101108\NBC 101108 0230PM CT World Report.txt,yes
+2008,nbc,nbc 08\October 08\101108\NBC 101108 0330PM CT World Report.txt,no
+2008,nbc,nbc 08\October 08\101108\NBC 101108 0900PM MT Newsroom.txt,yes
+2008,nbc,nbc 08\October 08\101308\NBC 101308 0300PM PT Evening News.txt,yes
+2008,nbc,nbc 08\October 08\101308\NBC 101308 1030PM ET Evening News.txt,yes
+2008,nbc,nbc 08\October 08\101508\NBC 101508 0700AM CT World Report.txt,yes
+2008,nbc,nbc 08\October 08\101608\NBC 101608 0400PM PT Morning News.txt,yes
+2008,nbc,nbc 08\October 08\101608\NBC 101608 0630PM MT Morning News.txt,yes
+2008,nbc,nbc 08\October 08\101608\NBC 101608 0830PM MT Breaking News.txt,yes
+2008,nbc,nbc 08\October 08\101608\NBC 101608 0930PM ET Evening News.txt,no
+2008,nbc,nbc 08\October 08\101608\NBC 101608 1100PM ET Newsroom.txt,yes
+2008,nbc,nbc 08\October 08\102008\NBC 102008 0600AM MT Evening News.txt,no
+2008,nbc,nbc 08\October 08\102008\NBC 102008 1230PM ET Morning News.txt,yes
+2008,nbc,nbc 08\October 08\102108\NBC 102108 0300PM MT Evening News.txt,yes
+2008,nbc,nbc 08\October 08\102108\NBC 102108 0630PM MT Newsroom.txt,no
+2008,nbc,nbc 08\October 08\102108\NBC 102108 1230AM PT World Report.txt,no
+2008,nbc,nbc 08\September 08\090208\NBC 090208 0400PM CT Morning News.txt,no
+2008,nbc,nbc 08\September 08\090208\NBC 090208 0530AM CT Breaking News.txt,no
+2008,nbc,nbc 08\September 08\090208\NBC 090208 0700AM ET Newsroom.txt,no
+2008,nbc,nbc 08\September 08\090208\NBC 090208 0900AM ET Breaking News.txt,no
+2008,nbc,nbc 08\September 08\090408\NBC 090408 0400PM ET Morning News.txt,yes
+2008,nbc,nbc 08\September 08\090408\NBC 090408 0830PM PT Newsroom.txt,yes
+2008,nbc,nbc 08\September 08\090408\NBC 090408 1030PM MT Morning News.txt,yes
+2008,nbc,nbc 08\September 08\090408\NBC 090408 1130AM CT World Report.txt,no
+2008,nbc,nbc 08\September 08\090608\NBC 090608 0800PM CT Newsroom.txt,yes
+2008,nbc,nbc 08\September 08\091308\NBC 091308 0100PM MT Morning News.txt,yes
+2008,nbc,nbc 08\September 08\091308\NBC 091308 0200PM MT Morning News.txt,no
+2008,nbc,nbc 08\September 08\091308\NBC 091308 0400PM ET Breaking News.txt,no
+2008,nbc,nbc 08\September 08\091308\NBC 091308 0500PM ET World Report.txt,no
+2008,nbc,nbc 08\September 08\091308\NBC 091308 1200PM ET Newsroom.txt,yes
+2008,nbc,nbc 08\September 08\091908\NBC 091908 0130AM PT Breaking News.txt,yes
+2008,nbc,nbc 08\September 08\091908\NBC 091908 0300PM ET World Report.txt,yes
+2008,nbc,nbc 08\September 08\091908\NBC 091908 0500AM MT Newsroom.txt,yes
+2008,nbc,nbc 08\September 08\091908\NBC 091908 0530AM MT Evening News.txt,no
+2008,nbc,nbc 08\September 08\091908\NBC 091908 0830AM CT Newsroom.txt,yes
+2010,nbc,nbc 10\July 10\070210\NBC 070210 0130AM MT World Report.txt,no
+2010,nbc,nbc 10\July 10\070210\NBC 070210 0600AM MT Morning News.txt,no
+2010,nbc,nbc 10\July 10\070210\NBC 070210 1100PM ET Evening News.txt,yes
+2010,nbc,nbc 10\July 10\070210\NBC 070210 1100PM PT Morning News.txt,yes
+2010,nbc,nbc 10\July 10\070210\NBC 070210 1130AM PT Morning News.txt,no
+2010,nbc,nbc 10\July 10\071010\NBC 071010 0200PM PT World Report.txt,yes
+2010,nbc,nbc 10\July 10\071010\NBC 071010 0500PM CT Evening News.txt,yes
+2010,nbc,nbc 10\July 10\071010\NBC 071010 1130PM PT Evening News.txt,no
+2010,nbc,nbc 10\July 10\071110\NBC 071110 0130PM PT Morning News.txt,yes
+2010,nbc,nbc 10\July 10\071110\NBC 071110 0900PM CT Morning News.txt,no
+2010,nbc,nbc 10\July 10\071110\NBC 071110 0930AM ET Evening News.txt,no
+2010,nbc,nbc 10\July 10\071410\NBC 071410 0600AM CT Evening News.txt,yes
+2010,nbc,nbc 10\July 10\071410\NBC 071410 0930AM MT Newsroom.txt,no
+2010,nbc,nbc 10\July 10\071410\NBC 071410 1200PM ET World Report.txt,yes
+2010,nbc,nbc 10\July 10\071510\NBC 071510 0130AM MT Evening News.txt,yes
+2010,nbc,nbc 10\July 10\071910\NBC 071910 0100PM MT Evening News.txt,yes
+2010,nbc,nbc 10\July 10\071910\NBC 071910 0930AM PT Breaking News.txt,no
+2010,nbc,nbc 10\July 10\071910\NBC 071910 1000PM PT World Report.txt,yes
+2010,nbc,nbc 10\July 10\071910\NBC 071910 1100PM CT Morning News.txt,yes
+2010,nbc,nbc 10\July 10\072210\NBC 072210 0200AM ET Breaking News.txt,yes
+2010,nbc,nbc 10\July 10\072210\NBC 072210 0300AM CT Evening News.txt,yes
+2010,nbc,nbc 10\July 10\072210\NBC 072210 0530AM CT Newsroom.txt,no
+2010,nbc,nbc 10\July 10\072510\NBC 072510 0630PM PT Evening News.txt,no
+2010,nbc,nbc 10\July 10\072510\NBC 072510 0930PM CT Morning News.txt,yes
+2010,nbc,nbc 10\July 10\072510\NBC 072510 1030AM CT Newsroom.txt,yes
+2010,nbc,nbc 10\July 10\072510\NBC 072510 1230AM ET Breaking News.txt,yes
+2010,nbc,nbc 10\November 10\110510\NBC 110510 0130PM ET Morning News.txt,yes
+2010,nbc,nbc 10\November 10\110510\NBC 110510 0330AM CT World Report.txt,no
+2010,nbc,nbc 10\November 10\110510\NBC 110510 0430PM CT Morning News.txt,no
+2010,nbc,nbc 10\November 10\110510\NBC 110510 0700PM PT World Report.txt,yes
+2010,nbc,nbc 10\November 10\110610\NBC 110610 1100PM ET Evening News.txt,yes
+2010,nbc,nbc 10\November 10\110610\NBC 110610 1130PM PT Newsroom.txt,no
+2010,nbc,nbc 10\November 10\110610\NBC 110610 1200AM CT Evening News.txt,yes
+2010,nbc,nbc 10\November 10\111110\NBC 111110 0500PM CT Evening News.txt,yes
+2010,nbc,nbc 10\November 10\111110\NBC 111110 0700PM PT Evening News.txt,yes
+2010,nbc,nbc 10\November 10\111110\NBC 111110 0930PM CT World Report.txt,yes
+2010,nbc,nbc 10\November 10\111110\NBC 111110 1130AM MT Morning News.txt,yes
+2010,nbc,nbc 10\November 10\111710\NBC 111710 0200AM MT Newsroom.txt,yes
+2010,nbc,nbc 10\November 10\111710\NBC 111710 0430AM MT Newsroom.txt,no
+2010,nbc,nbc 10\September 10\090910\NBC 090910 0630PM ET Newsroom.txt,no
+2010,nbc,nbc 10\September 10\090910\NBC 090910 1230AM PT Evening News.txt,yes
+2010,nbc,nbc 10\September 10\091310\NBC 091310 0500PM PT Evening News.txt,no
+2010,nbc,nbc 10\September 10\091310\NBC 091310 0530PM ET Evening News.txt,yes
+2010,nbc,nbc 10\September 10\091410\NBC 091410 1100PM CT Evening News.txt,no
+2010,nbc,nbc 10\September 10\091510\NBC 091510 0130AM CT Breaking News.txt,no
+2010,nbc,nbc 10\September 10\091510\NBC 091510 0630AM ET Breaking News.txt,yes
+2010,nbc,nbc 10\September 10\091510\NBC 091510 0830PM MT Morning News.txt,yes
+2010,nbc,nbc 10\September 10\091510\NBC 091510 0830PM PT World Report.txt,yes
+2010,nbc,nbc 10\September 10\091510\NBC 091510 0930PM CT Evening News.txt,no
+2010,nbc,nbc 10\September 10\091610\NBC 091610 0500PM MT Newsroom.txt,no
+2010,nbc,nbc 10\September 10\091810\NBC 091810 0100AM CT Morning News.txt,yes
+2010,nbc,nbc 10\September 10\091810\NBC 091810 1200PM CT Newsroom.txt,yes
+2010,nbc,nbc 10\September 10\091910\NBC 091910 0400PM CT World Report.txt,yes
+2010,nbc,nbc 10\September 10\091910\NBC 091910 0900PM PT World Report.txt,yes
+2010,nbc,nbc 10\September 10\091910\NBC 091910 0930PM ET Breaking News.txt,yes
+2010,nbc,nbc 10\September 10\091910\NBC 091910 1000AM ET Evening News.txt,no
+2010,nbc,nbc 10\September 10\091910\NBC 091910 1230AM PT World Report.txt,yes
+2010,nbc,nbc 10\September 10\092010\NBC 092010 0130PM PT Breaking News.txt,yes
+2011,nbc,nbc 11\July 11\070211\NBC 070211 0200AM PT Newsroom.txt,yes
+2011,nbc,nbc 11\July 11\070211\NBC 070211 0230AM ET Evening News.txt,no
+2011,nbc,nbc 11\July 11\070211\NBC 070211 1000PM MT Newsroom.txt,yes
+2011,nbc,nbc 11\July 11\070211\NBC 070211 1030AM MT Breaking News.txt,yes
+2011,nbc,nbc 11\July 11\070211\NBC 070211 1130AM CT World Report.txt,yes
+2011,nbc,nbc 11\July 11\070711\NBC 070711 1000PM MT World Report.txt,no
+2011,nbc,nbc 11\July 11\071011\NBC 071011 0400PM ET Morning News.txt,yes
+2011,nbc,nbc 11\July 11\071011\NBC 071011 1100PM CT Evening News.txt,no
+2011,nbc,nbc 11\July 11\071511\NBC 071511 0100PM CT Breaking News.txt,yes
+2011,nbc,nbc 11\July 11\071511\NBC 071511 0330PM PT Evening News.txt,no
+2011,nbc,nbc 11\July 11\071511\NBC 071511 0600AM CT Breaking News.txt,yes
+2011,nbc,nbc 11\July 11\071511\NBC 071511 0700PM CT Newsroom.txt,yes
+2011,nbc,nbc 11\July 11\071511\NBC 071511 0830AM ET Newsroom.txt,yes
+2011,nbc,nbc 11\July 11\072111\NBC 072111 0130PM PT Newsroom.txt,no
+2011,nbc,nbc 11\July 11\072111\NBC 072111 0330AM ET Evening News.txt,yes
+2011,nbc,nbc 11\July 11\072111\NBC 072111 0700AM MT Evening News.txt,yes
+2011,nbc,nbc 11\July 11\072611\NBC 072611 0100PM ET Newsroom.txt,yes
+2011,nbc,nbc 11\July 11\072611\NBC 072611 0300PM PT Breaking News.txt,no
+2011,nbc,nbc 11\July 11\072611\NBC 072611 0500PM MT Newsroom.txt,yes
+2011,nbc,nbc 11\July 11\072611\NBC 072611 1030PM PT Breaking News.txt,no
+2011,nbc,nbc 11\September 11\090211\NBC 090211 0200AM PT Breaking News.txt,no
+2011,nbc,nbc 11\September 11\090211\NBC 090211 0230AM ET Morning News.txt,yes
+2011,nbc,nbc 11\September 11\090211\NBC 090211 1100AM ET Evening News.txt,no
+2011,nbc,nbc 11\September 11\090211\NBC 090211 1230AM PT Evening News.txt,no
+2011,nbc,nbc 11\September 11\090711\NBC 090711 0100PM PT World Report.txt,yes
+2011,nbc,nbc 11\September 11\090711\NBC 090711 0200AM CT Morning News.txt,no
+2011,nbc,nbc 11\September 11\090811\NBC 090811 0300PM MT Evening News.txt,no
+2011,nbc,nbc 11\September 11\091511\NBC 091511 0500PM CT Breaking News.txt,no
+2011,nbc,nbc 11\September 11\091511\NBC 091511 0700AM PT World Report.txt,no
+2011,nbc,nbc 11\September 11\091511\NBC 091511 0800PM PT World Report.txt,yes
+2011,nbc,nbc 11\September 11\091511\NBC 091511 0900AM PT Newsroom.txt,yes
+2011,nbc,nbc 11\September 11\091511\NBC 091511 0930AM ET Morning News.txt,yes
+2011,nbc,nbc 11\September 11\092111\NBC 092111 0100AM MT Morning News.txt,yes
+2011,nbc,nbc 11\September 11\092111\NBC 092111 0200AM ET Newsroom.txt,yes
+2011,nbc,nbc 11\September 11\092111\NBC 092111 0230PM ET World Report.txt,yes
+2011,nbc,nbc 11\September 11\092111\NBC 092111 0600AM MT Newsroom.txt,no
+2011,nbc,nbc 11\September 11\092111\NBC 092111 1030PM MT World Report.txt,yes
+2011,nbc,nbc 11\September 11\092511\NBC 092511 0230PM ET Newsroom.txt,yes
+2011,nbc,nbc 11\September 11\092611\NBC 092611 0630PM CT Breaking News.txt,yes
+2011,nbc,nbc 11\September 11\092611\NBC 092611 0730PM ET Newsroom.txt,yes
+2011,nbc,nbc 11\September 11\092611\NBC 092611 0800PM MT World Report.txt,no
+2011,nbc,nbc 11\September 11\092811\NBC 092811 0500AM ET Newsroom.txt,no
+2011,nbc,nbc 11\September 11\092811\NBC 092811 1200PM MT World Report.txt,yes
+2012,nbc,nbc 12\August 12\080712\NBC 080712 0530PM ET Evening News.txt,yes
+2012,nbc,nbc 12\August 12\081112\NBC 081112 0630PM PT Morning News.txt,yes
+2012,nbc,nbc 12\August 12\081112\NBC 081112 0830AM CT World Report.txt,yes
+2012,nbc,nbc 12\August 12\081112\NBC 081112 0900PM MT World Report.txt,yes
+2012,nbc,nbc 12\August 12\081112\NBC 081112 1130AM ET Newsroom.txt,yes
+2012,nbc,nbc 12\August 12\081712\NBC 081712 0330AM PT World Report.txt,no
+2012,nbc,nbc 12\August 12\081712\NBC 081712 0330PM CT Morning News.txt,yes
+2012,nbc,nbc 12\August 12\081712\NBC 081712 0400AM CT Newsroom.txt,yes
+2012,nbc,nbc 12\August 12\081712\NBC 081712 0600PM PT Morning News.txt,no
+2012,nbc,nbc 12\August 12\081712\NBC 081712 0800AM ET Morning News.txt,yes
+2012,nbc,nbc 12\August 12\081912\NBC 081912 0800PM MT World Report.txt,no
+2012,nbc,nbc 12\August 12\081912\NBC 081912 0930PM PT Newsroom.txt,yes
+2012,nbc,nbc 12\August 12\081912\NBC 081912 1030PM ET Newsroom.txt,yes
+2012,nbc,nbc 12\August 12\082212\NBC 082212 0330AM CT World Report.txt,no
+2012,nbc,nbc 12\August 12\082212\NBC 082212 1130PM ET Newsroom.txt,yes
+2012,nbc,nbc 12\August 12\082812\NBC 082812 0100PM MT Newsroom.txt,yes
+2012,nbc,nbc 12\August 12\082812\NBC 082812 0600AM PT Evening News.txt,yes
+2012,nbc,nbc 12\August 12\082812\NBC 082812 0900AM CT Breaking News.txt,yes
+2012,nbc,nbc 12\August 12\082812\NBC 082812 0900PM MT Breaking News.txt,yes
+2012,nbc,nbc 12\August 12\082812\NBC 082812 1100PM ET World Report.txt,no
+2012,nbc,nbc 12\November 12\110112\NBC 110112 0400AM PT World Report.txt,yes
+2012,nbc,nbc 12\November 12\110112\NBC 110112 0530AM ET World Report.txt,no
+2012,nbc,nbc 12\November 12\110112\NBC 110112 0600AM PT Newsroom.txt,no
+2012,nbc,nbc 12\November 12\110112\NBC 110112 0600PM ET Evening News.txt,no
+2012,nbc,nbc 12\November 12\110412\NBC 110412 0330AM PT Newsroom.txt,no
+2012,nbc,nbc 12\November 12\110412\NBC 110412 0400PM CT Morning News.txt,yes
+2012,nbc,nbc 12\November 12\110512\NBC 110512 0100PM PT World Report.txt,no
+2012,nbc,nbc 12\November 12\110512\NBC 110512 0900PM PT Morning News.txt,yes
+2012,nbc,nbc 12\November 12\110512\NBC 110512 1100PM MT Evening News.txt,no
+2012,nbc,nbc 12\November 12\110912\NBC 110912 0100AM MT Breaking News.txt,yes
+2012,nbc,nbc 12\November 12\110912\NBC 110912 0830AM PT World Report.txt,yes
+2012,nbc,nbc 12\November 12\110912\NBC 110912 1230AM PT World Report.txt,yes
+2012,nbc,nbc 12\November 12\111012\NBC 111012 0430PM PT World Report.txt,yes
+2012,nbc,nbc 12\November 12\111012\NBC 111012 0530PM CT World Report.txt,yes
+2012,nbc,nbc 12\November 12\111212\NBC 111212 0400PM MT Morning News.txt,no
+2012,nbc,nbc 12\November 12\111212\NBC 111212 0430AM PT Newsroom.txt,yes
+2012,nbc,nbc 12\November 12\111212\NBC 111212 0700AM PT Morning News.txt,yes
+2012,nbc,nbc 12\November 12\111212\NBC 111212 1230AM PT World Report.txt,yes
+2012,nbc,nbc 12\November 12\111312\NBC 111312 0500AM PT Morning News.txt,yes
+2012,nbc,nbc 12\November 12\111312\NBC 111312 0930PM ET Breaking News.txt,yes
+2012,nbc,nbc 12\November 12\111312\NBC 111312 1030AM ET World Report.txt,no
+2012,nbc,nbc 12\November 12\111412\NBC 111412 0130AM ET Morning News.txt,no
+2012,nbc,nbc 12\November 12\111412\NBC 111412 0300PM MT Newsroom.txt,no
+2012,nbc,nbc 12\November 12\111412\NBC 111412 0700AM PT Evening News.txt,no
+2012,nbc,nbc 12\November 12\111412\NBC 111412 1130AM ET Morning News.txt,no
+2012,nbc,nbc 12\November 12\112212\NBC 112212 0700AM PT Newsroom.txt,yes
+2012,nbc,nbc 12\November 12\112212\NBC 112212 0930PM ET World Report.txt,yes
+2012,nbc,nbc 12\November 12\112212\NBC 112212 1130AM PT Breaking News.txt,yes
+2012,nbc,nbc 12\November 12\112412\NBC 112412 0430AM CT World Report.txt,yes
+2012,nbc,nbc 12\November 12\112412\NBC 112412 1200PM CT Breaking News.txt,no
+2012,nbc,nbc 12\October 12\100412\NBC 100412 0830PM ET World Report.txt,no
+2012,nbc,nbc 12\October 12\100412\NBC 100412 0930PM CT Newsroom.txt,yes
+2012,nbc,nbc 12\October 12\100412\NBC 100412 1000AM ET World Report.txt,no
+2012,nbc,nbc 12\October 12\100712\NBC 100712 0230PM CT Morning News.txt,yes
+2012,nbc,nbc 12\October 12\100712\NBC 100712 0400PM CT Breaking News.txt,no
+2012,nbc,nbc 12\October 12\100712\NBC 100712 0600AM PT Evening News.txt,no
+2012,nbc,nbc 12\October 12\100712\NBC 100712 1130AM CT Breaking News.txt,yes
+2012,nbc,nbc 12\October 12\101012\NBC 101012 0630AM PT Evening News.txt,yes
+2012,nbc,nbc 12\October 12\101012\NBC 101012 0830AM ET Morning News.txt,no
+2012,nbc,nbc 12\October 12\101012\NBC 101012 1000AM ET Evening News.txt,no
+2012,nbc,nbc 12\October 12\101212\NBC 101212 0330AM ET Breaking News.txt,yes
+2012,nbc,nbc 12\October 12\101212\NBC 101212 0530AM PT Evening News.txt,yes
+2012,nbc,nbc 12\October 12\101212\NBC 101212 0700PM MT World Report.txt,yes
+2012,nbc,nbc 12\October 12\102012\NBC 102012 0130AM MT World Report.txt,yes
+2012,nbc,nbc 12\October 12\102012\NBC 102012 0400AM ET Breaking News.txt,yes
+2012,nbc,nbc 12\October 12\102012\NBC 102012 0430PM MT Evening News.txt,yes
+2012,nbc,nbc 12\October 12\102412\NBC 102412 0330AM CT Newsroom.txt,no
+2012,nbc,nbc 12\October 12\102412\NBC 102412 0800AM MT World Report.txt,yes
+2012,nbc,nbc 12\October 12\102412\NBC 102412 0900PM ET Breaking News.txt,yes
+2012,nbc,nbc 12\October 12\102512\NBC 102512 0130AM CT Evening News.txt,no
+2012,nbc,nbc 12\October 12\102512\NBC 102512 0500PM MT World Report.txt,yes
+2012,nbc,nbc 12\October 12\102512\NBC 102512 0630AM CT Evening News.txt,no
+2012,nbc,nbc 12\October 12\102512\NBC 102512 0700PM MT Morning News.txt,no
+2012,nbc,nbc 12\October 12\102512\NBC 102512 0700PM MT World Report.txt,no
+2012,nbc,nbc 12\October 12\102712\NBC 102712 0400AM MT World Report.txt,no
+2012,nbc,nbc 12\October 12\102712\NBC 102712 1000PM PT World Report.txt,yes
+2012,nbc,nbc 12\September 12\090112\NBC 090112 0230AM PT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\090112\NBC 090112 1000AM ET Newsroom.txt,yes
+2012,nbc,nbc 12\September 12\090212\NBC 090212 0530AM MT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\090212\NBC 090212 1030AM PT World Report.txt,yes
+2012,nbc,nbc 12\September 12\091012\NBC 091012 0730AM PT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\091012\NBC 091012 0730PM MT Breaking News.txt,no
+2012,nbc,nbc 12\September 12\091012\NBC 091012 1000AM MT World Report.txt,yes
+2012,nbc,nbc 12\September 12\091012\NBC 091012 1030AM ET Newsroom.txt,yes
+2012,nbc,nbc 12\September 12\091112\NBC 091112 0230AM ET Morning News.txt,no
+2012,nbc,nbc 12\September 12\091212\NBC 091212 0100AM PT Newsroom.txt,no
+2012,nbc,nbc 12\September 12\091212\NBC 091212 0730PM ET Breaking News.txt,no
+2012,nbc,nbc 12\September 12\091712\NBC 091712 0230AM CT Breaking News.txt,yes
+2012,nbc,nbc 12\September 12\091712\NBC 091712 0330PM PT Newsroom.txt,yes
+2012,nbc,nbc 12\September 12\091712\NBC 091712 0430PM MT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\091712\NBC 091712 1200AM PT World Report.txt,no
+2012,nbc,nbc 12\September 12\091812\NBC 091812 1100AM PT Breaking News.txt,yes
+2012,nbc,nbc 12\September 12\092212\NBC 092212 0600PM CT World Report.txt,no
+2012,nbc,nbc 12\September 12\092212\NBC 092212 1000PM CT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\092212\NBC 092212 1130PM MT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\092612\NBC 092612 0500PM CT Evening News.txt,yes
+2012,nbc,nbc 12\September 12\092612\NBC 092612 0600AM MT Breaking News.txt,no
+2012,nbc,nbc 12\September 12\092612\NBC 092612 0600AM PT Morning News.txt,no
+2012,nbc,nbc 12\September 12\092612\NBC 092612 0830AM PT Breaking News.txt,no
+2012,nbc,nbc 12\September 12\092612\NBC 092612 1000AM CT Breaking News.txt,no
+2012,nbc,nbc 12\September 12\092712\NBC 092712 0130AM ET Breaking News.txt,yes
+2012,nbc,nbc 12\September 12\092712\NBC 092712 0200AM PT Newsroom.txt,yes

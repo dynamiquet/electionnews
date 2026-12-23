@@ -1,0 +1,3 @@
+CNN-ENT
+JUL 16 2010  MORNING NEWS
+Sample content for CNN 071610 1030AM CT Morning News.txt

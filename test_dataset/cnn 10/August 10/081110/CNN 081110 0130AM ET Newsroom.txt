@@ -1,0 +1,3 @@
+CNN-ENT
+AUG 11 2010  NEWSROOM
+Sample content for CNN 081110 0130AM ET Newsroom.txt

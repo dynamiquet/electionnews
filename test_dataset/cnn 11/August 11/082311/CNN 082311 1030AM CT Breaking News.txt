@@ -1,0 +1,3 @@
+CNN-ENT
+AUG 23 2011  BREAKING NEWS
+Sample content for CNN 082311 1030AM CT Breaking News.txt

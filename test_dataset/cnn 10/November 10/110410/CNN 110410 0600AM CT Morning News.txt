@@ -1,0 +1,3 @@
+CNN-ENT
+NOV 4 2010  MORNING NEWS
+Sample content for CNN 110410 0600AM CT Morning News.txt

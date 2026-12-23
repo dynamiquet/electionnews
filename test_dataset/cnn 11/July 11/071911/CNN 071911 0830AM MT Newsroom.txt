@@ -1,0 +1,3 @@
+CNN-ENT
+JUL 19 2011  NEWSROOM
+Sample content for CNN 071911 0830AM MT Newsroom.txt

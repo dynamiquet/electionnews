@@ -1,0 +1,3 @@
+CNN-ENT
+JUL 13 2010  WORLD REPORT
+Sample content for CNN 071310 1230AM MT World Report.txt

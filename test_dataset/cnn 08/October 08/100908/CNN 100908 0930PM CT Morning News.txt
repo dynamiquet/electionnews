@@ -1,0 +1,3 @@
+CNN-ENT
+OCT 9 2008  MORNING NEWS
+Sample content for CNN 100908 0930PM CT Morning News.txt

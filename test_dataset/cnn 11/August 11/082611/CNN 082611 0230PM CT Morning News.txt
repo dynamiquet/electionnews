@@ -1,0 +1,3 @@
+cnn
+AUG 26 2011  MORNING NEWS
+Sample content for CNN 082611 0230PM CT Morning News.txt

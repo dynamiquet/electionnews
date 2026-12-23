@@ -1,0 +1,3 @@
+cnn
+AUG 10 2011  NEWSROOM
+Sample content for CNN 081011 0230AM MT Newsroom.txt

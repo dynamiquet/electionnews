@@ -1,0 +1,3 @@
+CNN
+AUG 11 2010  MORNING NEWS
+Sample content for CNN 081110 1030PM PT Morning News.txt

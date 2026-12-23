@@ -1,0 +1,3 @@
+MSNBC-ENT
+NOV 1 2009  BREAKING NEWS
+Sample content for MSNBC 110109 1230PM PT Breaking News.txt

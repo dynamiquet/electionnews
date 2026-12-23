@@ -1,0 +1,3 @@
+CNN-ENT
+JUL 19 2010  EVENING NEWS
+Sample content for CNN 071910 0930PM PT Evening News.txt

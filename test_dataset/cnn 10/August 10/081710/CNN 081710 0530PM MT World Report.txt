@@ -1,0 +1,3 @@
+CNN
+AUG 17 2010  WORLD REPORT
+Sample content for CNN 081710 0530PM MT World Report.txt

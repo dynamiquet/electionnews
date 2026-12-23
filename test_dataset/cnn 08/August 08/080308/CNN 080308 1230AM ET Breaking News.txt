@@ -1,0 +1,3 @@
+CNN
+AUG 3 2008  BREAKING NEWS
+Sample content for CNN 080308 1230AM ET Breaking News.txt

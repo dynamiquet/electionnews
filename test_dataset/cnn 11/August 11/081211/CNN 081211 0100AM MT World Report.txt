@@ -1,0 +1,3 @@
+CNN-ENT
+AUG 12 2011  WORLD REPORT
+Sample content for CNN 081211 0100AM MT World Report.txt

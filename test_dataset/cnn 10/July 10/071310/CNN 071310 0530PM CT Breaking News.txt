@@ -1,0 +1,3 @@
+CNN-ENT
+JUL 13 2010  BREAKING NEWS
+Sample content for CNN 071310 0530PM CT Breaking News.txt

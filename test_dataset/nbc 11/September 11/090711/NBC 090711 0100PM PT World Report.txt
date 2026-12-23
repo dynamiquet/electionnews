@@ -1,0 +1,3 @@
+nbc
+SEP 7 2011  WORLD REPORT
+Sample content for NBC 090711 0100PM PT World Report.txt

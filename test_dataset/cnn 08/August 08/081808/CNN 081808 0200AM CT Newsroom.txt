@@ -1,0 +1,3 @@
+CNN
+AUG 18 2008  NEWSROOM
+Sample content for CNN 081808 0200AM CT Newsroom.txt

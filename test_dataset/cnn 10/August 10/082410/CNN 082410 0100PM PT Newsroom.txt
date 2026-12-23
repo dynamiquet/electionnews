@@ -1,0 +1,3 @@
+cnn
+AUG 24 2010  NEWSROOM
+Sample content for CNN 082410 0100PM PT Newsroom.txt
