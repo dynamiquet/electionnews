@@ -1,0 +1,16 @@
+# Real news-transcript datasets (keep the synthetic test_dataset)
+2004 Available Txt News Transcripts/
+2008 Available  Txt News Transcripts/
+2012 Available Txt News Transcripts/
+2016 Available Txt News Transcripts/
+2020 Available Txt News Transcripts/
+*Available*Txt News Transcripts/
+
+# Keep the prototype dataset
+!test_dataset/
+!test_dataset/**
+
+# macOS / archive junk that shows up in the real data
+__MACOSX/
+.DS_Store
+._*
